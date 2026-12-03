@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-02",
+  "backend": [
+    {
+      "suite": "unit",
+      "passed": 23,
+      "failed": 0,
+      "total": 23,
+      "linesCovered": 21,
+      "linesValid": 203,
+      "lineRate": 0.10339999999999999,
+      "branchRate": 0.6046,
+      "productLineRate": 1.0,
+      "packages": [
+        {
+          "name": "OrderFlow.Modules.Catalog",
+          "lineRate": 0.10339999999999999,
+          "branchRate": 0.6046
+        }
+      ]
+    },
+    {
+      "suite": "integration",
+      "passed": 32,
+      "failed": 0,
+      "total": 32,
+      "linesCovered": 328,
+      "linesValid": 488,
+      "lineRate": 0.6720999999999999,
+      "branchRate": 0.503,
+      "productLineRate": 1.0,
+      "packages": [
+        {
+          "name": "OrderFlow.Api",
+          "lineRate": 0.46659999999999996,
+          "branchRate": 0.3625
+        },
+        {
+          "name": "OrderFlow.Modules.Catalog",
+          "lineRate": 0.9605,
+          "branchRate": 0.8953
+        }
+      ]
+    }
+  ],
+  "frontend": {
+    "serverFailures": 0,
+    "uiLinesValid": 69,
+    "uiLinesCovered": 66,
+    "uiLineRate": 0.9565,
+    "uiBranchRate": 0.8636,
+    "uiTests": 12,
+    "uiFailures": 0,
+    "serverTests": 6
+  },
+  "remoteCiExecuted": false,
+  "browserVisualQa": "blocked: kernel assets runtime initialization failure"
+}

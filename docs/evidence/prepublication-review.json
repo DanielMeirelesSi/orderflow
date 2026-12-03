@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-02",
+  "status": "pre-publication reviewed; explicit approval pending",
+  "account": "DanielMeirelesSi",
+  "plannedRepository": "orderflow",
+  "repositoryLookup": "404 via connected tool; absence versus inaccessible repository not distinguished",
+  "git": {
+    "branch": "foundation",
+    "remotes": 0,
+    "stagedFiles": 0,
+    "commits": 0
+  },
+  "scope": "All non-ignored publication candidates; source/config static review and full content scan; raw test evidence inspected locally only",
+  "sanitization": [
+    "Removed absolute workstation path from historical preflight",
+    "Removed workstation process identifier and generalized synchronization provider",
+    "README local access links use explicit http://localhost"
+  ],
+  "sensitivePatternHits": 0,
+  "binaryCandidates": 0,
+  "ignoredPathsVerified": [
+    ".env",
+    ".tools",
+    "artifacts",
+    "apps/web/node_modules",
+    "apps/web/dist",
+    "src/OrderFlow.Api/bin",
+    "src/OrderFlow.Api/obj",
+    "src/OrderFlow.Modules.Catalog/bin",
+    "src/OrderFlow.Modules.Catalog/obj",
+    "tests/OrderFlow.Catalog.UnitTests/bin",
+    "tests/OrderFlow.Catalog.UnitTests/obj",
+    "tests/OrderFlow.Api.IntegrationTests/bin",
+    "tests/OrderFlow.Api.IntegrationTests/obj"
+  ],
+  "existingReportsInspected": {
+    "failures": 0,
+    "httpServerPassed": 6,
+    "uiPassed": 12,
+    "newSuiteExecution": false,
+    "unitPassed": 23,
+    "integrationPassed": 32
+  },
+  "independentReview": {
+    "mode": "read-only static review",
+    "actionableP1P2": 0,
+    "executableCandidates": "reviewed",
+    "powershellScriptsParsed": 6
+  },
+  "dependencies": {
+    "npmLockEntries": 261,
+    "actionPinsRevalidatedAgainstOfficialRefs": 4,
+    "nugetInventoryEntries": 87,
+    "nugetLockUniqueIdentities": 83,
+    "newApplicationDependencies": 0,
+    "npmInventoryMismatches": 0
+  },
+  "license": {
+    "proposal": "MIT",
+    "licenseFileCreated": false,
+    "adopted": false
+  },
+  "publicationMechanism": {
+    "githubCli": "not found on PATH or inspected standard paths",
+    "githubConnector": "authenticated; repository creation and ruleset administration not exposed",
+    "proposedPortableCliVersion": "2.106.0",
+    "newToolDownloadedOrExecuted": false
+  },
+  "remote": {
+    "workflowRuns": 0,
+    "experimentPullRequests": 0,
+    "rulesetsConfigured": 0,
+    "repositoryCreated": false,
+    "pushes": 0,
+    "deployments": 0,
+    "commitsCreated": 0
+  },
+  "limitations": [
+    "Static/manual scan, not a Gitleaks/Semgrep/Trivy execution",
+    "Historical local summaries do not prove remote CI or enforcement",
+    "Secure CLI authentication and free artifact-storage capacity still require confirmation",
+    "Owner can administratively edit rules; no bypass is proposed during experiments"
+  ]
+}

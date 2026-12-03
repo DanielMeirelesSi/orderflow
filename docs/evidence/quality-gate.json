@@ -1,0 +1,82 @@
+[
+  {
+    "backend": "success",
+    "frontend": "success",
+    "exit": 0
+  },
+  {
+    "backend": "success",
+    "frontend": "failure",
+    "exit": 1
+  },
+  {
+    "backend": "success",
+    "frontend": "cancelled",
+    "exit": 1
+  },
+  {
+    "backend": "success",
+    "frontend": "skipped",
+    "exit": 1
+  },
+  {
+    "backend": "failure",
+    "frontend": "success",
+    "exit": 1
+  },
+  {
+    "backend": "failure",
+    "frontend": "failure",
+    "exit": 1
+  },
+  {
+    "backend": "failure",
+    "frontend": "cancelled",
+    "exit": 1
+  },
+  {
+    "backend": "failure",
+    "frontend": "skipped",
+    "exit": 1
+  },
+  {
+    "backend": "cancelled",
+    "frontend": "success",
+    "exit": 1
+  },
+  {
+    "backend": "cancelled",
+    "frontend": "failure",
+    "exit": 1
+  },
+  {
+    "backend": "cancelled",
+    "frontend": "cancelled",
+    "exit": 1
+  },
+  {
+    "backend": "cancelled",
+    "frontend": "skipped",
+    "exit": 1
+  },
+  {
+    "backend": "skipped",
+    "frontend": "success",
+    "exit": 1
+  },
+  {
+    "backend": "skipped",
+    "frontend": "failure",
+    "exit": 1
+  },
+  {
+    "backend": "skipped",
+    "frontend": "cancelled",
+    "exit": 1
+  },
+  {
+    "backend": "skipped",
+    "frontend": "skipped",
+    "exit": 1
+  }
+]

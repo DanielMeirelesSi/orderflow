@@ -1,0 +1,14 @@
+[
+  {
+    "image": "orderflow-api:foundation",
+    "runtimeFilesScanned": 3986,
+    "generatedCredentialFound": false,
+    "applicationEnvOrSourceFound": false
+  },
+  {
+    "image": "orderflow-web:foundation",
+    "runtimeFilesScanned": 5711,
+    "generatedCredentialFound": false,
+    "applicationEnvOrSourceFound": false
+  }
+]

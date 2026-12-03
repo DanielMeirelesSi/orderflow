@@ -1,0 +1,476 @@
+{
+  "date": "2026-12-03",
+  "status": "authorized initial publication snapshot",
+  "scope": "UTF-8 LF non-ignored candidates, excluding this inventory from its own hash",
+  "candidateFileCountIncludingInventory": 94,
+  "inventoryEntryCount": 93,
+  "license": "MIT, copyright 2026 DanielMeirelesSi",
+  "badge": "real repository workflow URL, no asserted result",
+  "files": [
+    {
+      "path": ".config/dotnet-tools.json",
+      "bytes": 140,
+      "sha256": "2b7b3d16afb3827e5160a1c3d49dbaa432ec059eae6f8dbdc01bbf4d43609da0"
+    },
+    {
+      "path": ".dockerignore",
+      "bytes": 254,
+      "sha256": "f626c95e851d9a72b199d760bd5f8209cf31b3d11e95e35a1f8d4c26f51facdc"
+    },
+    {
+      "path": ".editorconfig",
+      "bytes": 328,
+      "sha256": "696f50c6e73ca36e3d512ed4add240878b32a7db4078f66441aca73f7ae02e6b"
+    },
+    {
+      "path": ".env.example",
+      "bytes": 188,
+      "sha256": "e71489277f3923103b005378e78a14be79e1a83aad3f41043b801905a3493a0b"
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 32,
+      "sha256": "23302dd90b8bb74b44d365fafef8df20f809b61cb347023951ecf60a88a29651"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 3509,
+      "sha256": "92c006d62c1bcd002c4b63f0d41fec36a11cfb683b5dace562f4f7b7039d9a9f"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 164,
+      "sha256": "eb9f1b476fbdf142b95f20354e5baaf29b204752d27d7a841fbefe77a78c860b"
+    },
+    {
+      "path": "apps/web/.npmrc",
+      "bytes": 78,
+      "sha256": "d5dc75bc2bb8b124e49cb3fdfb3b44a7951414c9377c127f2e663ec5243cadbd"
+    },
+    {
+      "path": "apps/web/.prettierignore",
+      "bytes": 45,
+      "sha256": "0b737e348f781f0573ef62ae5f68f984eca718f732a9fb9c95054f57363e1a50"
+    },
+    {
+      "path": "apps/web/.prettierrc.json",
+      "bytes": 48,
+      "sha256": "32dcd743a0ffca59a737c87abcfcc3f57a0cede5cedb6a8b1b68d32a3b6d4506"
+    },
+    {
+      "path": "apps/web/Dockerfile",
+      "bytes": 956,
+      "sha256": "e82b5e2049741f85a6e2e6323dd234c4daddbdf678962fd8e654c588276ad44c"
+    },
+    {
+      "path": "apps/web/eslint.config.js",
+      "bytes": 728,
+      "sha256": "218fca7c1b8318dc160437dc09d74623742e31de78c2aebaa724896d87035b03"
+    },
+    {
+      "path": "apps/web/index.html",
+      "bytes": 316,
+      "sha256": "adb8121caf3c5fcc83a43357d8a63cdbf892a6066342c7d049891f7253a2cd2b"
+    },
+    {
+      "path": "apps/web/package-lock.json",
+      "bytes": 133106,
+      "sha256": "ad42b1ddc3843038211112be766e61f4c400341dcf613bc87a1528395670f1f3"
+    },
+    {
+      "path": "apps/web/package.json",
+      "bytes": 1432,
+      "sha256": "f6981fcac9b84f18ffd6df8d91bba41d766338faa87f6cdc7c5e048545b8daa1"
+    },
+    {
+      "path": "apps/web/server.mjs",
+      "bytes": 4728,
+      "sha256": "fd943dc42a0e4aaf3cc5f37536d9d21ab504c24306710d2e8ba93a166320cd7f"
+    },
+    {
+      "path": "apps/web/server.test.mjs",
+      "bytes": 4216,
+      "sha256": "10c27dbbe7b12fcb70498c7f0e888a42254f33fc2b83de3614d84d9a15963446"
+    },
+    {
+      "path": "apps/web/src/App.test.tsx",
+      "bytes": 6028,
+      "sha256": "659e9520a05f998fe15e7018793bf340d395abd21106d3528a4c06debf2095df"
+    },
+    {
+      "path": "apps/web/src/App.tsx",
+      "bytes": 123,
+      "sha256": "ec9d9f7f98e8f99331159637c629000800268dcca16bf964d8abc20e92fc16b4"
+    },
+    {
+      "path": "apps/web/src/features/products/api.ts",
+      "bytes": 2337,
+      "sha256": "6da3dca4fe90824a3b41286e8f520a20a4b6b8ce1d8a1291ea324cbfc9073694"
+    },
+    {
+      "path": "apps/web/src/features/products/ProductsPage.tsx",
+      "bytes": 7987,
+      "sha256": "ab54b146c58129f3d3ca56679504471b335bc66e6784684967baa07ad9867476"
+    },
+    {
+      "path": "apps/web/src/main.tsx",
+      "bytes": 157,
+      "sha256": "bfa395715b1c127b8e177a75a5041bd699dd05f54bd12b37245e4fdd83bed9f1"
+    },
+    {
+      "path": "apps/web/src/style.css",
+      "bytes": 5323,
+      "sha256": "ab747952e8cdc5f6586dcb4ec3abc666ec6691d7adcead0df94d2549505e059d"
+    },
+    {
+      "path": "apps/web/src/test-setup.ts",
+      "bytes": 194,
+      "sha256": "8fec89d69677fad9717bef0806dcce7343d3e4e5e2a404332824551072aed2fc"
+    },
+    {
+      "path": "apps/web/tsconfig.json",
+      "bytes": 489,
+      "sha256": "806e03225c38467eea3561bef2bc26ed139d87dd61b331e2450c6a73a68f7215"
+    },
+    {
+      "path": "apps/web/vite.config.ts",
+      "bytes": 760,
+      "sha256": "2e2b9dd9d76a2ddadfa7073f8a9e8c5a88a078b8e1441225b3092a9b6afdd45e"
+    },
+    {
+      "path": "compose.yaml",
+      "bytes": 1974,
+      "sha256": "0af7ab982650f63cec6dab15646c431a8335d9121d67fcc3ea49be93ef254a45"
+    },
+    {
+      "path": "Directory.Build.props",
+      "bytes": 521,
+      "sha256": "83dc4bac2246667e19fb6f270ceb04eee378cf15bec873e4126532a740970679"
+    },
+    {
+      "path": "Directory.Packages.props",
+      "bytes": 747,
+      "sha256": "aaff84ba8a804a1ea9ef16410cfa7cf77ad02a4dd68e40cff1d2688a516e617a"
+    },
+    {
+      "path": "docs/adr/0001-modular-monolith.md",
+      "bytes": 1347,
+      "sha256": "6fb9f6e827407775ede0ae19d62d609f6be09b34f8fb7ba50c611da10c50dab4"
+    },
+    {
+      "path": "docs/adr/0002-postgresql-test-isolation.md",
+      "bytes": 2021,
+      "sha256": "1af935f369945cdd0d5afdf92ee776f547d69f11442cde3cd1d8186933fef3a7"
+    },
+    {
+      "path": "docs/architecture.md",
+      "bytes": 4642,
+      "sha256": "5a744c14c0719f1df95ef7904fa18482f36026f1043f0052844fdb0e1336eb08"
+    },
+    {
+      "path": "docs/dependencies.md",
+      "bytes": 7199,
+      "sha256": "d7594de0a838ec07d5e6fec07c079d9ca44b674cd5840abb18f339f26d9d3fb5"
+    },
+    {
+      "path": "docs/evidence/container-images.json",
+      "bytes": 650,
+      "sha256": "943d86233b997df14a408b2eea9a5e8e7b269d715a926864ae8bc010c97ea656"
+    },
+    {
+      "path": "docs/evidence/container-smoke.json",
+      "bytes": 188,
+      "sha256": "b886548e5c40ee4f266be614b42c5240970cc130bb03e0ba50178bd1a504bf2b"
+    },
+    {
+      "path": "docs/evidence/dependency-verification.json",
+      "bytes": 813,
+      "sha256": "abf05c34d5c1aa547e800e2a1c991114a894a58a817000e453c683041d444bf2"
+    },
+    {
+      "path": "docs/evidence/failure-probes.json",
+      "bytes": 276,
+      "sha256": "2b60f6d4dd1070fc28bc26c5c47e16ea9a9c4396b17ef21e601faa98d8b09442"
+    },
+    {
+      "path": "docs/evidence/github-actions.json",
+      "bytes": 860,
+      "sha256": "e4d533a7f8fc99ceece3d88ad3f88c87aeec911953f20a9f3a6dde4ae2abe8fa"
+    },
+    {
+      "path": "docs/evidence/native-runtime.json",
+      "bytes": 206,
+      "sha256": "0544d411fbb056cd1a82bb6d9e14482eaabadc899a02446fe83036381f0830ef"
+    },
+    {
+      "path": "docs/evidence/npm-packages.json",
+      "bytes": 97458,
+      "sha256": "6b83de05b9d595cf20d1cb572c3d1fcc6786c1308d3803cd9703a9447c1a62ef"
+    },
+    {
+      "path": "docs/evidence/nuget-packages.json",
+      "bytes": 13853,
+      "sha256": "6de1e8db126edbbbf47015f0a647c3f7672c6e1b434aaeb726cacd7998327e44"
+    },
+    {
+      "path": "docs/evidence/postgresql-persistence.json",
+      "bytes": 119,
+      "sha256": "f8d9c82d7ccde91a01885a645bac38ea9d3e88d0dbea08793f600240fd1921aa"
+    },
+    {
+      "path": "docs/evidence/prepublication-review.json",
+      "bytes": 2780,
+      "sha256": "0373e3c10d80588a29178b3477e51ca4eb969ff3dd57ec3b256c504947e47382"
+    },
+    {
+      "path": "docs/evidence/quality-gate.json",
+      "bytes": 1235,
+      "sha256": "8356ba561dfbd44cf26fcf5610a45ac6548c8acb89a30884ca9e2701771e065b"
+    },
+    {
+      "path": "docs/evidence/remote-ci/publication-context.json",
+      "bytes": 1078,
+      "sha256": "5dfa643894f03dc8e42b39384071b62abc14c10d9a8784e7cf3fd91248f7656b"
+    },
+    {
+      "path": "docs/evidence/review-regressions-after.json",
+      "bytes": 138,
+      "sha256": "6c9cb3d7f878028a56a108abc234153206c393ba4050c64741287a7ce49cfd68"
+    },
+    {
+      "path": "docs/evidence/review-regressions-before.json",
+      "bytes": 138,
+      "sha256": "87f87f9bdc413ad4799c0240c5d8f5f737e974f28bd6c104c3c20ccaceaccade"
+    },
+    {
+      "path": "docs/evidence/runtime-image-audit.json",
+      "bytes": 329,
+      "sha256": "758519113f97bcf17d8f4574142d9eb2e3aaf56fbd2bad3c38bb0293235258a8"
+    },
+    {
+      "path": "docs/evidence/sensitive-data-check.json",
+      "bytes": 188,
+      "sha256": "2f311cc32f5ee9c1d048eb1aeb77a9436f5a4daaef48b85d3115504f562625fe"
+    },
+    {
+      "path": "docs/evidence/test-isolation-refusal.json",
+      "bytes": 95,
+      "sha256": "b11fec09314b3f913eeb3fd91275f6fd79235c5a61f4e5bef4dcfbe4922e6b20"
+    },
+    {
+      "path": "docs/evidence/test-summary.json",
+      "bytes": 1309,
+      "sha256": "f9b97546a94568c08f703dc6eaccff5bd2f6d1437dcc46c1efbf3789b9868201"
+    },
+    {
+      "path": "docs/foundation-preflight.md",
+      "bytes": 15998,
+      "sha256": "e03a6548bcb68f7f55b59b246b51551c86cde18219fafbb1878be14f17444ecc"
+    },
+    {
+      "path": "docs/foundation-progress.md",
+      "bytes": 5535,
+      "sha256": "869d4c618134ca78d4e694799a5024c9d57e5b8d554f12656f3fe457918a1be2"
+    },
+    {
+      "path": "docs/foundation-verification.md",
+      "bytes": 18046,
+      "sha256": "d9880c721ffe00530e512e587a0a570522f64368f36505a720c79e80577624b6"
+    },
+    {
+      "path": "docs/remote-ci-verification.md",
+      "bytes": 7946,
+      "sha256": "0897e2e0c75bbdb4f8b5a712e1748e3b992e79d8cda315c63110d2bcf1d1eb88"
+    },
+    {
+      "path": "docs/requirements.md",
+      "bytes": 3612,
+      "sha256": "44b0f007e4870fd005ba0362402a4c2cb3e903386d1f261653bcdcd6b01630ae"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-12-02-foundation.md",
+      "bytes": 20767,
+      "sha256": "ce30df4b4175f010e21cff4e17b8e8dcefc6c7b66a3c9e46d20d3820423bd173"
+    },
+    {
+      "path": "global.json",
+      "bytes": 125,
+      "sha256": "42b8918ed27e0e312a10f4b2e2153d67a280dca9c97f7d54112f2978ec1f60a2"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1073,
+      "sha256": "5bc29986dc1c50a6ab0f9a3edcb02fe2744e1a3c266f3f7ecc65def6c6fbc470"
+    },
+    {
+      "path": "NuGet.Config",
+      "bytes": 302,
+      "sha256": "dc8a30e09763f797a770b68361b6ea6de76c90fcd565631e3dd83b68ee55b0e3"
+    },
+    {
+      "path": "OrderFlow.slnx",
+      "bytes": 435,
+      "sha256": "e1ffe6e97e4b57c82bf5c9e3c4940b3ba23113e84d28b493c601265939023fc9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9858,
+      "sha256": "9cb9b92337c3ee6f0d4bfb24d703835cdd44ddbbec36b53def2d279f0697169b"
+    },
+    {
+      "path": "scripts/Check-QualityGate.ps1",
+      "bytes": 336,
+      "sha256": "bf29869cba7eb44d141883479dcf8335f1e382c2282ac58f6607afac76fb9e49"
+    },
+    {
+      "path": "scripts/Initialize-Local.ps1",
+      "bytes": 597,
+      "sha256": "d12b4ffc8b3e7880fd68e10505868f74ba47f9e44a62f668a5ee5d775ccc089b"
+    },
+    {
+      "path": "scripts/Set-LocalEnvironment.ps1",
+      "bytes": 910,
+      "sha256": "4296f4bef1794681f2f068a43f8be32f26fe3e4c372d5ece2986e7b6b2a83e4e"
+    },
+    {
+      "path": "scripts/Use-Toolchain.ps1",
+      "bytes": 1179,
+      "sha256": "1cb5df95a588e016ab9302be5ac402e0667466063884dd256860e0a783bb722b"
+    },
+    {
+      "path": "scripts/Verify-Backend.ps1",
+      "bytes": 1067,
+      "sha256": "e67af3bc02643bd3c3bffcfc8cf432af37608bab21641167c0c6458430fc2bff"
+    },
+    {
+      "path": "scripts/Verify-Frontend.ps1",
+      "bytes": 788,
+      "sha256": "e0d15a904761915ae361f5500d326f4822c79cd89e70453b09283a1b5f3c2039"
+    },
+    {
+      "path": "src/OrderFlow.Api/ApiErrors.cs",
+      "bytes": 1362,
+      "sha256": "4c45730ebcedd451441fb8243c65a3bfa71422ce22e3f435139469ae4cfb1c4a"
+    },
+    {
+      "path": "src/OrderFlow.Api/appsettings.json",
+      "bytes": 189,
+      "sha256": "424587ff6a4445375c1421e34ca79a9d6b31cf587679a0a2a86a513cf5f380cb"
+    },
+    {
+      "path": "src/OrderFlow.Api/CatalogReadiness.cs",
+      "bytes": 1233,
+      "sha256": "75b4865f792a0d0fb629c5dc96d01579a5a488fab02313e1ae261e6a1d57bd8e"
+    },
+    {
+      "path": "src/OrderFlow.Api/Dockerfile",
+      "bytes": 1268,
+      "sha256": "164a6dfc7402ea28934ac7a02415f8a68417ad8b4981f36d23e8d885df4123a8"
+    },
+    {
+      "path": "src/OrderFlow.Api/OrderFlow.Api.csproj",
+      "bytes": 331,
+      "sha256": "5d57e0bd94574533ae3c531ca5fc7a62cdd28902e9aba22fad3fac2a29b8f23c"
+    },
+    {
+      "path": "src/OrderFlow.Api/packages.lock.json",
+      "bytes": 9704,
+      "sha256": "750c0b4006a3b17d3e6845773b2b107a6762c1bf52f9ac37e4bcfe0ff0dbc60b"
+    },
+    {
+      "path": "src/OrderFlow.Api/Program.cs",
+      "bytes": 2521,
+      "sha256": "012384af132398967c6511c4828d0aca7e03bdfc2c181ce9fef6f3e997480a8c"
+    },
+    {
+      "path": "src/OrderFlow.Api/Properties/launchSettings.json",
+      "bytes": 226,
+      "sha256": "7a5c2094a00c88c55bfc0c2cedf065c78e2633423c6bf69a1fc0fbe0b47dc2cd"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/CatalogModule.cs",
+      "bytes": 638,
+      "sha256": "ee5cbc6d16871f83315392eb1e9a620de5a846acdb59ea6f6f1be0b3cda06001"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/OrderFlow.Modules.Catalog.csproj",
+      "bytes": 366,
+      "sha256": "2cad6ecafebb5806eba2a817671aa3b8107a8d5c4203d3d189f2b490575f3b9e"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/packages.lock.json",
+      "bytes": 8897,
+      "sha256": "5c1f98b30da7b1b929b435bdae41052b98897ca1a9276fbfb51c43558a712492"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/Persistence/CatalogDbContext.cs",
+      "bytes": 1261,
+      "sha256": "a64f7caf28119aa45903548d11a74fcff7569a6b606f80926b8b59bd660fbcd3"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/Persistence/Migrations/20261202135613_InitialCatalog.cs",
+      "bytes": 1751,
+      "sha256": "ebbadd3884594407ade276024b3279e0c08bb25ce5b81b123b0b86d23073734b"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/Persistence/Migrations/20261202135613_InitialCatalog.Designer.cs",
+      "bytes": 2542,
+      "sha256": "2f4f6b248217d3ccbfd1bcddd2cc9322b6bb51d9640ceab123186bca58e22fe2"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/Persistence/Migrations/CatalogDbContextModelSnapshot.cs",
+      "bytes": 2443,
+      "sha256": "41bf3a6d660631d309823abad1aaada5ec1adcceda769f596ba1abcbd36489c6"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/Products/Product.cs",
+      "bytes": 1775,
+      "sha256": "65338612ae68686c9ae841817635d134271c727dac8b3f1b365166d737a35a4c"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/Products/ProductContracts.cs",
+      "bytes": 432,
+      "sha256": "bfa8b432d5a22282b66e01fee509abbbbe3986de6cbf71616de261689459119e"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/Products/ProductEndpoints.cs",
+      "bytes": 2896,
+      "sha256": "94c4553c7b6ef743dacf2db922cc7484ed580bb67a0f8f938684345940be17f2"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/Products/ProductPriceJsonConverter.cs",
+      "bytes": 1963,
+      "sha256": "047448df74ef68586714e22572f49a77e10a9b3f947a955d02e64165c0363877"
+    },
+    {
+      "path": "tests/OrderFlow.Api.IntegrationTests/CatalogApiTests.cs",
+      "bytes": 13345,
+      "sha256": "ce4caf768cd407f177a4f04ce836df46eedad4e5a94fc93e7a76ba366fd030f1"
+    },
+    {
+      "path": "tests/OrderFlow.Api.IntegrationTests/OrderFlow.Api.IntegrationTests.csproj",
+      "bytes": 702,
+      "sha256": "e770560afb14c2c0851bd05eabade60fceb878b9d0cb4a18ad04a26072ce8e94"
+    },
+    {
+      "path": "tests/OrderFlow.Api.IntegrationTests/packages.lock.json",
+      "bytes": 25822,
+      "sha256": "962855cace93c407c5b2214379044cadbf55da85389aa47911c4e5603901b109"
+    },
+    {
+      "path": "tests/OrderFlow.Catalog.UnitTests/OrderFlow.Catalog.UnitTests.csproj",
+      "bytes": 658,
+      "sha256": "640574b49c253696445a0002830dbb61da12f9211d39af336ffc636afb2c79df"
+    },
+    {
+      "path": "tests/OrderFlow.Catalog.UnitTests/packages.lock.json",
+      "bytes": 12714,
+      "sha256": "c1e7d3bab4add9537644c687d83d03d05d6657cf47823bafd1415b5c73b22249"
+    },
+    {
+      "path": "tests/OrderFlow.Catalog.UnitTests/ProductTests.cs",
+      "bytes": 2865,
+      "sha256": "007d151b53619dc48a942d73aa05da17875f06872ed683b83531ccf64b19d562"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "tag": "postgres:18.7-bookworm",
+    "digest": "postgres@sha256:e742a2668255221388004f3a42b6150a2103f5054ab3a4a93ae9e4f01e551c35"
+  },
+  {
+    "tag": "node:24.23.0-bookworm-slim",
+    "digest": "node@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f"
+  },
+  {
+    "tag": "mcr.microsoft.com/dotnet/sdk:10.0.404",
+    "digest": "mcr.microsoft.com/dotnet/sdk@sha256:046c6df62a10abcd536338aeefa0aba0faa63d028f35250e50ef62feb2a034db"
+  },
+  {
+    "tag": "mcr.microsoft.com/dotnet/aspnet:10.0.15",
+    "digest": "mcr.microsoft.com/dotnet/aspnet@sha256:8f53668f73aeeaa7a97b2306c11c982889bbb9e2f30f2054e791ebc42658aa1c"
+  }
+]

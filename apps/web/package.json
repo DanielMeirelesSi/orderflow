@@ -1,0 +1,48 @@
+{
+  "name": "orderflow-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.23.0",
+    "npm": "11.21.3"
+  },
+  "packageManager": "npm@11.21.3",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "format:check": "prettier --check .",
+    "format": "prettier --write .",
+    "lint": "eslint . --max-warnings 0",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest",
+    "test:ci": "vitest run --coverage",
+    "test:server": "node --test --test-reporter=spec --test-reporter=junit --test-reporter-destination=stdout --test-reporter-destination=../../artifacts/frontend/server-junit.xml server.test.mjs",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/user-event": "14.6.14",
+    "@types/node": "24.19.4",
+    "typescript": "6.0.3",
+    "eslint": "10.16.0",
+    "vite": "8.4.1",
+    "@testing-library/react": "16.3.3",
+    "@eslint/js": "10.0.1",
+    "@types/react-dom": "19.3.0",
+    "jsdom": "31.0.1",
+    "eslint-plugin-react-refresh": "0.5.8",
+    "prettier": "3.10.1",
+    "typescript-eslint": "8.74.0",
+    "@vitest/coverage-v8": "5.1.2",
+    "globals": "17.15.0",
+    "@testing-library/jest-dom": "8.0.0",
+    "@types/react": "19.3.3",
+    "vitest": "5.1.2",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "@vitejs/plugin-react": "6.3.1"
+  }
+}

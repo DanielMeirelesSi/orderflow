@@ -1,0 +1,45 @@
+{
+  "sdk": "10.0.404",
+  "node": "24.23.0",
+  "npm": "11.21.3",
+  "nodeSignatureFingerprint": "5BE8A3F6C8A5C01D106C0AD820B1A390B168D356",
+  "nugetSignatureVerificationExit": 0,
+  "nugetSignaturesVerified": 88,
+  "npmLockedPackages": 261,
+  "npmInstalledPackages": 235,
+  "npmLifecycleScriptsExecuted": 0,
+  "licenseGroups": [
+    {
+      "license": "Apache-2.0",
+      "count": 18
+    },
+    {
+      "license": "BlueOak-1.0.0",
+      "count": 3
+    },
+    {
+      "license": "BSD-2-Clause",
+      "count": 8
+    },
+    {
+      "license": "BSD-3-Clause",
+      "count": 3
+    },
+    {
+      "license": "CC-BY-4.0",
+      "count": 1
+    },
+    {
+      "license": "ISC",
+      "count": 11
+    },
+    {
+      "license": "MIT",
+      "count": 205
+    },
+    {
+      "license": "MPL-2.0",
+      "count": 12
+    }
+  ]
+}

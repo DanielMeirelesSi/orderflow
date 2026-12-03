@@ -1,0 +1,17 @@
+.tools/
+artifacts/
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+**/coverage/
+**/.vitest/
+.env
+.env.*
+!.env.example
+*.user
+*.suo
+.vs/
+.idea/
+.superpowers/
+TestResults/

@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OrderFlow.Api/OrderFlow.Api.csproj" />
+    <Project Path="src/OrderFlow.Modules.Catalog/OrderFlow.Modules.Catalog.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OrderFlow.Catalog.UnitTests/OrderFlow.Catalog.UnitTests.csproj" />
+    <Project Path="tests/OrderFlow.Api.IntegrationTests/OrderFlow.Api.IntegrationTests.csproj" />
+  </Folder>
+</Solution>

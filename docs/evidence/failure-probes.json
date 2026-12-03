@@ -1,0 +1,16 @@
+[
+  {
+    "scope": "backend",
+    "exit": 1,
+    "assertionFailures": 1,
+    "subsequentIntegrationPassed": 32,
+    "restored": true
+  },
+  {
+    "scope": "frontend",
+    "exit": 1,
+    "assertionFailures": 1,
+    "subsequentHttpServerFailures": 0,
+    "restored": true
+  }
+]

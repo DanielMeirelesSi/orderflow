@@ -1,0 +1,10 @@
+[
+  {
+    "name": "excessive-significant-decimals",
+    "status": 400
+  },
+  {
+    "name": "null-codepoint-name",
+    "status": 400
+  }
+]

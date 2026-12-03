@@ -1,0 +1,26 @@
+[
+  {
+    "name": "actions/checkout",
+    "version": "v7.0.1",
+    "sha": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+    "licenseFirstLine": "MIT (full license reviewed from the pinned official repository)"
+  },
+  {
+    "name": "actions/setup-dotnet",
+    "version": "v6.1.0",
+    "sha": "0f4a354dd5547a28c70b7853dbd95d5b67886e73",
+    "licenseFirstLine": "MIT (full license reviewed from the pinned official repository)"
+  },
+  {
+    "name": "actions/setup-node",
+    "version": "v7.2.0",
+    "sha": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+    "licenseFirstLine": "MIT (full license reviewed from the pinned official repository)"
+  },
+  {
+    "name": "actions/upload-artifact",
+    "version": "v7.0.2",
+    "sha": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+    "licenseFirstLine": "MIT (full license reviewed from the pinned official repository)"
+  }
+]

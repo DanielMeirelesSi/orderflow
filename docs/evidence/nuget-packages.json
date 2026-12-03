@@ -1,0 +1,524 @@
+[
+  {
+    "name": "coverlet.collector",
+    "version": "10.1.1",
+    "license": "MIT",
+    "repository": "https://github.com/coverlet-coverage/coverlet.git"
+  },
+  {
+    "name": "dotnet-ef",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Humanizer.Core",
+    "version": "2.14.1",
+    "license": "MIT",
+    "repository": "https://github.com/Humanizr/Humanizer"
+  },
+  {
+    "name": "Microsoft.ApplicationInsights",
+    "version": "2.23.0",
+    "license": "MIT",
+    "repository": "https://github.com/Microsoft/ApplicationInsights-dotnet"
+  },
+  {
+    "name": "Microsoft.AspNetCore.Mvc.Testing",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.AspNetCore.OpenApi",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.AspNetCore.TestHost",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Bcl.AsyncInterfaces",
+    "version": "6.0.0",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/runtime"
+  },
+  {
+    "name": "Microsoft.Build.Framework",
+    "version": "17.11.31",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/msbuild"
+  },
+  {
+    "name": "Microsoft.Build.Framework",
+    "version": "18.0.2",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/msbuild"
+  },
+  {
+    "name": "Microsoft.CodeAnalysis.Analyzers",
+    "version": "3.11.0",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/roslyn-analyzers"
+  },
+  {
+    "name": "Microsoft.CodeAnalysis.Common",
+    "version": "5.0.0",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/roslyn"
+  },
+  {
+    "name": "Microsoft.CodeAnalysis.CSharp",
+    "version": "5.0.0",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/roslyn"
+  },
+  {
+    "name": "Microsoft.CodeAnalysis.CSharp.Workspaces",
+    "version": "5.0.0",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/roslyn"
+  },
+  {
+    "name": "Microsoft.CodeAnalysis.Workspaces.Common",
+    "version": "5.0.0",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/roslyn"
+  },
+  {
+    "name": "Microsoft.CodeAnalysis.Workspaces.MSBuild",
+    "version": "5.0.0",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/roslyn"
+  },
+  {
+    "name": "Microsoft.CodeCoverage",
+    "version": "18.12.0",
+    "license": "MIT",
+    "repository": "https://github.com/microsoft/vstest"
+  },
+  {
+    "name": "Microsoft.EntityFrameworkCore",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.EntityFrameworkCore.Abstractions",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.EntityFrameworkCore.Analyzers",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.EntityFrameworkCore.Design",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.EntityFrameworkCore.Relational",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Caching.Abstractions",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Caching.Memory",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Configuration",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Configuration.Abstractions",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Configuration.Binder",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Configuration.CommandLine",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Configuration.EnvironmentVariables",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Configuration.FileExtensions",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Configuration.Json",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Configuration.UserSecrets",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.DependencyInjection",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.DependencyModel",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Diagnostics",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Diagnostics.Abstractions",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.FileProviders.Abstractions",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.FileProviders.Physical",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.FileSystemGlobbing",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Hosting",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Hosting.Abstractions",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Logging",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Logging.Abstractions",
+    "version": "10.0.0",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Logging.Abstractions",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Logging.Configuration",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Logging.Console",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Logging.Debug",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Logging.EventLog",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Logging.EventSource",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Options",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Options.ConfigurationExtensions",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.Extensions.Primitives",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "Microsoft.NET.Test.Sdk",
+    "version": "18.12.0",
+    "license": "MIT",
+    "repository": "https://github.com/microsoft/vstest"
+  },
+  {
+    "name": "Microsoft.OpenApi",
+    "version": "2.13.0",
+    "license": "MIT",
+    "repository": "https://github.com/Microsoft/OpenAPI.NET"
+  },
+  {
+    "name": "Microsoft.Testing.Extensions.Telemetry",
+    "version": "2.5.2",
+    "license": "MIT",
+    "repository": "https://github.com/microsoft/testfx"
+  },
+  {
+    "name": "Microsoft.Testing.Extensions.TrxReport.Abstractions",
+    "version": "2.5.2",
+    "license": "MIT",
+    "repository": "https://github.com/microsoft/testfx"
+  },
+  {
+    "name": "Microsoft.Testing.Platform",
+    "version": "2.5.2",
+    "license": "MIT",
+    "repository": "https://github.com/microsoft/testfx"
+  },
+  {
+    "name": "Microsoft.Testing.Platform.MSBuild",
+    "version": "2.5.2",
+    "license": "MIT",
+    "repository": "https://github.com/microsoft/testfx"
+  },
+  {
+    "name": "Microsoft.TestPlatform.ObjectModel",
+    "version": "18.12.0",
+    "license": "MIT",
+    "repository": "https://github.com/microsoft/vstest"
+  },
+  {
+    "name": "Microsoft.TestPlatform.TestHost",
+    "version": "18.12.0",
+    "license": "MIT",
+    "repository": "https://github.com/microsoft/vstest"
+  },
+  {
+    "name": "Microsoft.VisualStudio.SolutionPersistence",
+    "version": "1.0.52",
+    "license": "MIT",
+    "repository": "https://github.com/microsoft/vs-solutionpersistence"
+  },
+  {
+    "name": "Microsoft.Win32.Registry",
+    "version": "5.0.0",
+    "license": "MIT",
+    "repository": "git://github.com/dotnet/runtime"
+  },
+  {
+    "name": "Mono.TextTemplating",
+    "version": "3.0.0",
+    "license": "MIT",
+    "repository": "https://github.com/mono/t4"
+  },
+  {
+    "name": "Newtonsoft.Json",
+    "version": "13.0.3",
+    "license": "MIT",
+    "repository": "https://github.com/JamesNK/Newtonsoft.Json"
+  },
+  {
+    "name": "Newtonsoft.Json",
+    "version": "13.0.4",
+    "license": "MIT",
+    "repository": "https://github.com/JamesNK/Newtonsoft.Json"
+  },
+  {
+    "name": "Npgsql",
+    "version": "10.0.4",
+    "license": "PostgreSQL",
+    "repository": "https://github.com/npgsql/npgsql"
+  },
+  {
+    "name": "Npgsql.EntityFrameworkCore.PostgreSQL",
+    "version": "10.0.4",
+    "license": "PostgreSQL",
+    "repository": "https://github.com/npgsql/efcore.pg"
+  },
+  {
+    "name": "System.CodeDom",
+    "version": "6.0.0",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/runtime"
+  },
+  {
+    "name": "System.Composition",
+    "version": "9.0.0",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/runtime"
+  },
+  {
+    "name": "System.Composition.AttributedModel",
+    "version": "9.0.0",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/runtime"
+  },
+  {
+    "name": "System.Composition.Convention",
+    "version": "9.0.0",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/runtime"
+  },
+  {
+    "name": "System.Composition.Hosting",
+    "version": "9.0.0",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/runtime"
+  },
+  {
+    "name": "System.Composition.Runtime",
+    "version": "9.0.0",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/runtime"
+  },
+  {
+    "name": "System.Composition.TypedParts",
+    "version": "9.0.0",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/runtime"
+  },
+  {
+    "name": "System.Diagnostics.EventLog",
+    "version": "10.0.15",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/dotnet"
+  },
+  {
+    "name": "System.Security.AccessControl",
+    "version": "6.0.1",
+    "license": "MIT",
+    "repository": "https://github.com/dotnet/runtime"
+  },
+  {
+    "name": "xunit.analyzers",
+    "version": "2.3.0",
+    "license": "Apache-2.0",
+    "repository": "https://github.com/xunit/xunit.analyzers"
+  },
+  {
+    "name": "xunit.runner.visualstudio",
+    "version": "4.0.1",
+    "license": "Apache-2.0",
+    "repository": "https://github.com/xunit/visualstudio.xunit"
+  },
+  {
+    "name": "xunit.v3",
+    "version": "4.0.3",
+    "license": "Apache-2.0",
+    "repository": "https://github.com/xunit/xunit"
+  },
+  {
+    "name": "xunit.v3.assert",
+    "version": "4.0.3",
+    "license": "Apache-2.0",
+    "repository": "https://github.com/xunit/xunit"
+  },
+  {
+    "name": "xunit.v3.common",
+    "version": "4.0.3",
+    "license": "Apache-2.0",
+    "repository": "https://github.com/xunit/xunit"
+  },
+  {
+    "name": "xunit.v3.core.mtp-v2",
+    "version": "4.0.3",
+    "license": "Apache-2.0",
+    "repository": "https://github.com/xunit/xunit"
+  },
+  {
+    "name": "xunit.v3.extensibility.core",
+    "version": "4.0.3",
+    "license": "Apache-2.0",
+    "repository": "https://github.com/xunit/xunit"
+  },
+  {
+    "name": "xunit.v3.mtp-v2",
+    "version": "4.0.3",
+    "license": "Apache-2.0",
+    "repository": "https://github.com/xunit/xunit"
+  },
+  {
+    "name": "xunit.v3.runner.common",
+    "version": "4.0.3",
+    "license": "Apache-2.0",
+    "repository": "https://github.com/xunit/xunit"
+  },
+  {
+    "name": "xunit.v3.runner.inproc.console",
+    "version": "4.0.3",
+    "license": "Apache-2.0",
+    "repository": "https://github.com/xunit/xunit"
+  }
+]

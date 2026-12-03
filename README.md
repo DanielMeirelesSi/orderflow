@@ -1,0 +1,135 @@
+# OrderFlow
+
+[![CI](https://github.com/DanielMeirelesSi/orderflow/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/DanielMeirelesSi/orderflow/actions/workflows/ci.yml)
+
+**Order Management & Processing Platform** — a modular monolith built to demonstrate verifiable software engineering through a small, working ecommerce workflow.
+
+Foundation implements a PostgreSQL-backed product catalog, a React interface, meaningful automated tests, containerized local execution and a reproducible CI definition. Orders, inventory reservations, payments, authentication, asynchronous processing and production deployment are future work.
+
+## Architecture
+
+```text
+Browser → React / Node static server → ASP.NET Core host → Catalog module → PostgreSQL
+                                      /health/live         product rules
+                                      /health/ready        EF Core + migrations
+                                      /openapi/v1.json     SKU unique constraint
+```
+
+The host composes one Catalog module. Product rules and persistence belong to that module; there are no generic repositories, mediator pipelines or empty future modules. See [architecture](docs/architecture.md), [decisions](docs/adr/0001-modular-monolith.md) and [requirements](docs/requirements.md).
+
+## Requirements
+
+- .NET SDK **10.0.404**, Node.js **24.23.0**, npm **11.21.3**.
+- Docker with a running Linux engine and Docker Compose v2 or later.
+- PowerShell 7 (`pwsh`) for the shared Windows/Linux verification scripts; GitHub-hosted Ubuntu runners provide it.
+- Loopback ports **5080** (API), **5173** (Vite), **8080** (container web), **55432** (development PostgreSQL), **55433** (test PostgreSQL).
+
+The current workspace has verified SDK/Node distributions in ignored `.tools/`. A fresh checkout needs the exact toolchain versions from their official publishers. `scripts/Use-Toolchain.ps1` uses local distributions when present, otherwise validates tools on PATH. It modifies only the current process environment. No global tools, profile changes or paid service are required.
+
+## Run the containers
+
+From the repository root, in PowerShell:
+
+```powershell
+# First run only: generates ignored, random local database passwords.
+./scripts/Initialize-Local.ps1
+docker compose up -d --wait db-dev
+docker compose build api web
+docker compose run --rm --no-deps api --migrate
+docker compose up -d --wait api web
+```
+
+Open [OrderFlow](http://localhost:8080), [API readiness](http://localhost:5080/health/ready) and [OpenAPI JSON](http://localhost:5080/openapi/v1.json). Use the `http://` scheme explicitly. OpenAPI is exposed only in Development/Testing. The Compose stack deliberately uses Development and is a **local development configuration**.
+
+Migrations are explicit: application startup never modifies the schema. Readiness remains unsuccessful until the expected migrations and required product columns exist; liveness is independent of the database.
+
+```powershell
+docker compose stop                         # preserve development data
+docker compose --profile test stop db-test  # test service is opt-in
+```
+
+PostgreSQL 18 stores its versioned data directory below `/var/lib/postgresql`. The development volume is mounted at that parent path. Do not replace it with the old `/var/lib/postgresql/data` mount pattern. See the [persistence and isolation ADR](docs/adr/0002-postgresql-test-isolation.md). Do not use `down --volumes` unless you intend to delete the project's development data.
+
+## Run and debug native processes
+
+Stop container API/web first so they release port 5080:
+
+```powershell
+docker compose stop api web
+. ./scripts/Use-Toolchain.ps1
+. ./scripts/Set-LocalEnvironment.ps1
+docker compose up -d --wait db-dev
+dotnet restore OrderFlow.slnx --locked-mode --configfile NuGet.Config
+dotnet run --project src/OrderFlow.Api --configuration Release -- --migrate
+dotnet watch --project src/OrderFlow.Api run
+```
+
+In a second PowerShell terminal:
+
+```powershell
+. ./scripts/Use-Toolchain.ps1 -SkipDotnet
+Set-Location apps/web
+npm ci --ignore-scripts --no-audit --no-fund
+npm run dev
+```
+
+Vite serves [the development UI](http://127.0.0.1:5173) and proxies `/api` to port 5080. VS Code can launch the `OrderFlow.Api` launch profile or attach a C# debugger to the running API when a debugger is already installed. Set a breakpoint in `Products/ProductEndpoints.cs`; use browser developer tools for the React request and validation flow. No editor extension is installed automatically.
+
+To add a deliberate schema change, edit the EF model, then use the pinned project-local tool:
+
+```powershell
+dotnet tool restore --configfile NuGet.Config
+dotnet ef migrations add DescriptiveName --project src/OrderFlow.Modules.Catalog --startup-project src/OrderFlow.Api --output-dir Persistence/Migrations
+```
+
+Review the migration and snapshot, test against an empty test schema, then apply it explicitly. No production connection string belongs in this repository.
+
+## Product API example
+
+```powershell
+$product = @{ sku = 'KEY-001'; name = 'Mechanical keyboard'; price = 199.90 } | ConvertTo-Json
+Invoke-RestMethod http://127.0.0.1:5080/api/products -Method Post -ContentType application/json -Body $product
+Invoke-RestMethod 'http://127.0.0.1:5080/api/products?page=1&pageSize=20'
+```
+
+SKUs are trimmed, uppercased and unique. A valid price is a JSON number in BRL between `0.01` and `99999999.99` with at most two decimal places. Invalid input returns 400 Problem Details; an equivalent existing SKU returns 409. Simultaneous creates are protected by PostgreSQL's unique constraint. This is duplicate-SKU protection, not an order/payment idempotency mechanism.
+
+## Verify exactly what CI verifies
+
+```powershell
+docker compose --profile test up -d --wait db-test
+. ./scripts/Set-LocalEnvironment.ps1
+./scripts/Verify-Backend.ps1
+./scripts/Verify-Frontend.ps1
+```
+
+The scripts require the pinned tools, fail on nonzero native exit codes and are called unchanged by GitHub Actions. `-SkipRestore` / `-SkipInstall` are conveniences for repeated local checks with an already verified dependency state; CI uses neither flag.
+
+- **Unit tests:** pure product normalization, validation and price boundaries.
+- **PostgreSQL HTTP integration:** real migrations, isolated schemas, persistence, pagination, duplicate races, health, database failure and OpenAPI through `WebApplicationFactory`.
+- **Interface tests:** real React components with HTTP simulated at `fetch`; these are **not E2E tests**.
+- **HTTP server tests:** actual loopback HTTP tests of the native Node static server and proxy, using a controlled upstream server.
+
+Reports are generated in ignored `artifacts/backend/` (TRX/Cobertura) and `artifacts/frontend/` (JUnit/Cobertura/LCOV). Coverage is measured without an arbitrary minimum threshold. Read [the verification report](docs/foundation-verification.md) for actual results and limits.
+
+Tests refuse the development database. Local tests require the dedicated loopback port 55433 plus `orderflow_test` database/user; GitHub Actions uses its own ephemeral service on 5432. Each HTTP test owns and cleans a random schema in that test database. Missing PostgreSQL is a failure, never a skipped integration suite.
+
+## CI definition
+
+[`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs on PRs targeting `main` and pushes to `main`. Independent Backend and Frontend jobs perform locked installation, formatting, lint/analyzers, types, production builds and tests. They upload only explicit report paths, even after test failure, with seven-day retention. The final **CI / Required** check requires success from both jobs, rejecting failure, cancellation and skipped results. All Actions are fixed to full verified SHAs; token permissions are read-only; obsolete PR runs are cancelled.
+
+The public repository is [DanielMeirelesSi/orderflow](https://github.com/DanielMeirelesSi/orderflow). **Remote execution and main protection are being validated; no remote success is claimed until observed.** The badge reads the actual GitHub workflow state. See [the live verification record](docs/remote-ci-verification.md).
+
+OrderFlow is licensed under [MIT](LICENSE), copyright 2026 DanielMeirelesSi. Third-party license notices remain applicable.
+
+## Local configuration and dependency policy
+
+`.env.example` contains placeholders. `Initialize-Local.ps1` generates `.env` without printing values; Git and Docker contexts exclude it. Application logging excludes raw exceptions, request bodies, SQL values and connection strings. Container builds do not receive database credentials; runtime containers receive only the local connection they need. Do not publish `docker inspect`, expanded Compose output or raw process environments: runtime configuration contains the generated local credentials.
+
+API/web run as non-root users with read-only filesystems, dropped Linux capabilities and no-new-privileges. The frontend HTTP server is Node's built-in `node:http`, not an additional package or image. It serves only the production entrypoint/assets, restricts proxying to a fixed API origin and returns sanitized proxy errors. Local database connections explicitly disable unused GSS negotiation; production transport/authentication is a future decision.
+
+Dependency changes require review of identity, stable version/peer compatibility, license, integrity and execution hooks. npm installation scripts are disabled. NuGet and npm lockfiles are generated by their package managers. See [dependency provenance and licenses](docs/dependencies.md) and [the preflight](docs/foundation-preflight.md).
+
+## Next step
+
+After authorized remote CI validation, add stock ownership and reservation rules with concurrent transaction tests. Keep the modular monolith; introduce asynchronous infrastructure only when a concrete workflow needs it.

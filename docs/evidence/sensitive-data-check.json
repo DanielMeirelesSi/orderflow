@@ -1,0 +1,6 @@
+{
+  "sourceAndArtifactGeneratedSecretMatches": 0,
+  "imageConfigAndHistoryGeneratedSecretMatches": 0,
+  "dockerContextExclusionProbePassed": true,
+  "runtimeFilesystemAuditPassed": true
+}

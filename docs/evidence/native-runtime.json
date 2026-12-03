@@ -1,0 +1,10 @@
+{
+  "nativeApiReady": true,
+  "viteHtml": 200,
+  "viteTypeScriptModule": 200,
+  "viteApiProxy": true,
+  "realPostgresql": true,
+  "browserExecution": false,
+  "temporaryApiPort": 5081,
+  "vitePort": 5173
+}

@@ -1,0 +1,6 @@
+{
+  "containerChanged": true,
+  "mount": "/var/lib/postgresql",
+  "productSurvivedRecreation": true,
+  "status": 200
+}

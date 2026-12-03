@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-03",
+  "repository": "https://github.com/DanielMeirelesSi/orderflow",
+  "visibility": "public",
+  "defaultBranch": "main",
+  "license": "MIT",
+  "attribution": "2026 DanielMeirelesSi",
+  "cli": {
+    "tokenSource": "keyring",
+    "sha256": "d406f442ca0baa3d3e9c695e9cded1aa48e67dad3294b8947e5ab84f980b4844",
+    "version": "2.106.0",
+    "plaintextCredentialPersistence": false,
+    "authenticode": "Valid GitHub, Inc.",
+    "globalGitConfigurationChanged": false
+  },
+  "freeResources": {
+    "compute": "standard ubuntu-24.04 runners in public repository",
+    "storageIncludedGB": 0.5,
+    "rulesets": "available for public repository on GitHub Free",
+    "paidUsageAuthorized": false,
+    "confirmationDate": "2026-12-03",
+    "missionArtifactMonitoringBudgetMB": 50,
+    "storageUsedGB": 0,
+    "storageEvidenceSource": "owner-provided account UI; screenshot not published"
+  },
+  "remoteWorkflowExecution": "not started at this publication snapshot",
+  "textNormalization": "UTF-8 LF; line-ending normalization only, no executable behavior changed"
+}
