@@ -1,0 +1,72 @@
+{
+  "baselineSha": "882fd98540d74801a2de963aaf80ae5e26ce232b",
+  "restoredFiles": [
+    {
+      "path": "src/OrderFlow.Api/ApiErrors.cs",
+      "sha256": "4c45730ebcedd451441fb8243c65a3bfa71422ce22e3f435139469ae4cfb1c4a"
+    },
+    {
+      "path": "src/OrderFlow.Api/CatalogReadiness.cs",
+      "sha256": "75b4865f792a0d0fb629c5dc96d01579a5a488fab02313e1ae261e6a1d57bd8e"
+    },
+    {
+      "path": "src/OrderFlow.Api/Program.cs",
+      "sha256": "012384af132398967c6511c4828d0aca7e03bdfc2c181ce9fef6f3e997480a8c"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/CatalogModule.cs",
+      "sha256": "ee5cbc6d16871f83315392eb1e9a620de5a846acdb59ea6f6f1be0b3cda06001"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/Persistence/CatalogDbContext.cs",
+      "sha256": "a64f7caf28119aa45903548d11a74fcff7569a6b606f80926b8b59bd660fbcd3"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/Persistence/Migrations/20261202135613_InitialCatalog.cs",
+      "sha256": "ebbadd3884594407ade276024b3279e0c08bb25ce5b81b123b0b86d23073734b"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/Persistence/Migrations/20261202135613_InitialCatalog.Designer.cs",
+      "sha256": "2f4f6b248217d3ccbfd1bcddd2cc9322b6bb51d9640ceab123186bca58e22fe2"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/Persistence/Migrations/CatalogDbContextModelSnapshot.cs",
+      "sha256": "41bf3a6d660631d309823abad1aaada5ec1adcceda769f596ba1abcbd36489c6"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/Products/Product.cs",
+      "sha256": "65338612ae68686c9ae841817635d134271c727dac8b3f1b365166d737a35a4c"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/Products/ProductContracts.cs",
+      "sha256": "bfa8b432d5a22282b66e01fee509abbbbe3986de6cbf71616de261689459119e"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/Products/ProductEndpoints.cs",
+      "sha256": "94c4553c7b6ef743dacf2db922cc7484ed580bb67a0f8f938684345940be17f2"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/Products/ProductPriceJsonConverter.cs",
+      "sha256": "047448df74ef68586714e22572f49a77e10a9b3f947a955d02e64165c0363877"
+    },
+    {
+      "path": "tests/OrderFlow.Api.IntegrationTests/CatalogApiTests.cs",
+      "sha256": "ce4caf768cd407f177a4f04ce836df46eedad4e5a94fc93e7a76ba366fd030f1"
+    },
+    {
+      "path": "tests/OrderFlow.Catalog.UnitTests/ProductTests.cs",
+      "sha256": "007d151b53619dc48a942d73aa05da17875f06872ed683b83531ccf64b19d562"
+    }
+  ],
+  "csharpSourcesAndAssertionsUnchanged": true,
+  "allExecutablePathsCompared": [
+    "src",
+    "tests",
+    "apps",
+    "scripts",
+    ".github"
+  ],
+  "executableDiffFiles": [],
+  "regressionChange": "Removed SKU Trim only; restored exact baseline bytes",
+  "originalTestsModified": false
+}

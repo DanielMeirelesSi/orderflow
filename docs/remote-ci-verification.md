@@ -1,6 +1,6 @@
 # Remote CI Validation
 
-Status: **execution authorized; initial publication in preparation**. Date: 2026-12-03. Local Foundation validation is complete. Remote runs and branch-enforcement outcomes are recorded only after they actually occur.
+Status: **experiment A passed remotely; protected PR experiments in progress**. Date: 2026-12-03. Local Foundation validation is complete. Remote runs and branch-enforcement outcomes are recorded only after they actually occur.
 
 ## Repository and authorization
 
@@ -38,13 +38,13 @@ Triggers are pushes to `main` and PRs targeting it. Permissions are `contents: r
 
 | Stage | Commit/run/PR evidence | Current result |
 | --- | --- | --- |
-| Initial main publication / experiment A | Not pushed at this document snapshot. | Pending first real workflow. |
+| Initial main publication / experiment A | Commit `882fd98540d74801a2de963aaf80ae5e26ce232b`; [run 47113055412](https://github.com/DanielMeirelesSi/orderflow/actions/runs/47113055412). | Backend, Frontend and final gate succeeded. |
 | Backend, Frontend and final gate | No observed run URLs yet. | No claimed remote result. |
 | Job durations and remote tests/coverage | Not observed. | Pending downloaded logs/reports. |
 | Artifacts | Not generated remotely. | Names, IDs, sizes, expiry and digests will be recorded. |
-| Main protection | Not configured yet. | Will use the observed final check identity and GitHub App origin. |
-| Experiment B: regression | Validation branch/PR not yet created. | Pending original-assertion failure and owner-authenticated blocked state. |
-| Experiment C: correction | Not executed. | Pending green current-head checks and unblocked merge state. |
+| Main protection | [Ruleset 28659240](https://github.com/DanielMeirelesSi/orderflow/rules/28659240), API readback recorded. | Active on main; `CI / Required`, GitHub Actions App 15368; no bypass. |
+| Experiment B: regression | [PR #1](https://github.com/DanielMeirelesSi/orderflow/pull/1); [run 47114153207](https://github.com/DanielMeirelesSi/orderflow/actions/runs/47114153207), commit `633ba3e962f13685506627624c32b28b98876026`. | 1 unit + 2 integration failures; Backend/final gate failed; owner-authenticated `BLOCKED`. |
+| Experiment C: correction | Approved business source restored byte-for-byte; original assertions unchanged. | Next remote run and merge-state observation pending. |
 
 ## Main protection and controlled experiments
 
