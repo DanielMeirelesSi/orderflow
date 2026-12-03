@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-03",
+  "environment": "local PowerShell 7; not remote cancellation/skip experiments",
+  "command": "pwsh -NoLogo -NoProfile -File scripts/Check-QualityGate.ps1 -Backend <state> -Frontend <state>",
+  "scriptSha256": "bf29869cba7eb44d141883479dcf8335f1e382c2282ac58f6607afac76fb9e49",
+  "cases": [
+    {
+      "backend": "success",
+      "frontend": "success",
+      "exitCode": 0
+    },
+    {
+      "backend": "success",
+      "frontend": "failure",
+      "exitCode": 1
+    },
+    {
+      "backend": "success",
+      "frontend": "cancelled",
+      "exitCode": 1
+    },
+    {
+      "backend": "success",
+      "frontend": "skipped",
+      "exitCode": 1
+    },
+    {
+      "backend": "failure",
+      "frontend": "success",
+      "exitCode": 1
+    },
+    {
+      "backend": "failure",
+      "frontend": "failure",
+      "exitCode": 1
+    },
+    {
+      "backend": "failure",
+      "frontend": "cancelled",
+      "exitCode": 1
+    },
+    {
+      "backend": "failure",
+      "frontend": "skipped",
+      "exitCode": 1
+    },
+    {
+      "backend": "cancelled",
+      "frontend": "success",
+      "exitCode": 1
+    },
+    {
+      "backend": "cancelled",
+      "frontend": "failure",
+      "exitCode": 1
+    },
+    {
+      "backend": "cancelled",
+      "frontend": "cancelled",
+      "exitCode": 1
+    },
+    {
+      "backend": "cancelled",
+      "frontend": "skipped",
+      "exitCode": 1
+    },
+    {
+      "backend": "skipped",
+      "frontend": "success",
+      "exitCode": 1
+    },
+    {
+      "backend": "skipped",
+      "frontend": "failure",
+      "exitCode": 1
+    },
+    {
+      "backend": "skipped",
+      "frontend": "cancelled",
+      "exitCode": 1
+    },
+    {
+      "backend": "skipped",
+      "frontend": "skipped",
+      "exitCode": 1
+    }
+  ],
+  "allExpected": true
+}

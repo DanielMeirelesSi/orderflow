@@ -118,7 +118,7 @@ Tests refuse the development database. Local tests require the dedicated loopbac
 
 [`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs on PRs targeting `main` and pushes to `main`. Independent Backend and Frontend jobs perform locked installation, formatting, lint/analyzers, types, production builds and tests. They upload only explicit report paths, even after test failure, with seven-day retention. The final **CI / Required** check requires success from both jobs, rejecting failure, cancellation and skipped results. All Actions are fixed to full verified SHAs; token permissions are read-only; obsolete PR runs are cancelled.
 
-The public repository is [DanielMeirelesSi/orderflow](https://github.com/DanielMeirelesSi/orderflow). **Remote execution and main protection are being validated; no remote success is claimed until observed.** The badge reads the actual GitHub workflow state. See [the live verification record](docs/remote-ci-verification.md).
+The public repository is [DanielMeirelesSi/orderflow](https://github.com/DanielMeirelesSi/orderflow). [Baseline CI](https://github.com/DanielMeirelesSi/orderflow/actions/runs/47113055412) passed **73 tests**. In [PR #1](https://github.com/DanielMeirelesSi/orderflow/pull/1), a controlled business regression failed three original tests and the required gate; GitHub blocked merge for the owner. Restoring the exact approved implementation passed all 73 tests and changed the PR state from `BLOCKED` to `CLEAN`. The active main ruleset requires an up-to-date PR and `CI / Required` from GitHub Actions, without bypass. See [real runs, coverage, artifacts and enforcement evidence](docs/remote-ci-verification.md). The badge reads main's actual workflow state.
 
 OrderFlow is licensed under [MIT](LICENSE), copyright 2026 DanielMeirelesSi. Third-party license notices remain applicable.
 
@@ -132,4 +132,4 @@ Dependency changes require review of identity, stable version/peer compatibility
 
 ## Next step
 
-After authorized remote CI validation, add stock ownership and reservation rules with concurrent transaction tests. Keep the modular monolith; introduce asynchronous infrastructure only when a concrete workflow needs it.
+Define stock ownership and reservation rules with concurrent transaction tests in the next mission. Keep the modular monolith; introduce asynchronous infrastructure only when a concrete workflow needs it.
