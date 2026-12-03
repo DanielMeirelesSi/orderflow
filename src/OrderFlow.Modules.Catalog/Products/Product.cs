@@ -9,7 +9,7 @@ public sealed class Product
 
     public static Product Create(string? sku, string? name, decimal? price)
     {
-        var normalizedSku = sku?.ToUpperInvariant() ?? "";
+        var normalizedSku = sku?.Trim().ToUpperInvariant() ?? "";
         var normalizedName = name?.Trim() ?? "";
         var errors = new Dictionary<string, string[]>();
         if (normalizedSku.Length is < 1 or > 32 ||

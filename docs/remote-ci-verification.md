@@ -43,8 +43,8 @@ Triggers are pushes to `main` and PRs targeting it. Permissions are `contents: r
 | Job durations and remote tests/coverage | Not observed. | Pending downloaded logs/reports. |
 | Artifacts | Not generated remotely. | Names, IDs, sizes, expiry and digests will be recorded. |
 | Main protection | [Ruleset 28659240](https://github.com/DanielMeirelesSi/orderflow/rules/28659240), API readback recorded. | Active on main; `CI / Required`, GitHub Actions App 15368; no bypass. |
-| Experiment B: regression | Validation branch/PR not yet created. | Pending original-assertion failure and owner-authenticated blocked state. |
-| Experiment C: correction | Not executed. | Pending green current-head checks and unblocked merge state. |
+| Experiment B: regression | [PR #1](https://github.com/DanielMeirelesSi/orderflow/pull/1); [run 47114153207](https://github.com/DanielMeirelesSi/orderflow/actions/runs/47114153207), commit `633ba3e962f13685506627624c32b28b98876026`. | 1 unit + 2 integration failures; Backend/final gate failed; owner-authenticated `BLOCKED`. |
+| Experiment C: correction | Approved business source restored byte-for-byte; original assertions unchanged. | Next remote run and merge-state observation pending. |
 
 ## Main protection and controlled experiments
 
