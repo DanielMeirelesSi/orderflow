@@ -1,0 +1,93 @@
+{
+  "runId": 47113055412,
+  "url": "https://github.com/DanielMeirelesSi/orderflow/actions/runs/47113055412",
+  "source": "Downloaded GitHub Actions TRX, JUnit and Cobertura artifacts; duplicate Cobertura copies deduplicated by SHA-256",
+  "tests": [
+    {
+      "suite": "integration",
+      "total": 32,
+      "passed": 32,
+      "failed": 0,
+      "failedTests": []
+    },
+    {
+      "suite": "unit",
+      "total": 23,
+      "passed": 23,
+      "failed": 0,
+      "failedTests": []
+    },
+    {
+      "suite": "interface-mocked-http",
+      "total": 12,
+      "passed": 12,
+      "failed": 0
+    },
+    {
+      "suite": "native-http-server",
+      "total": 6,
+      "passed": 6,
+      "failed": 0
+    }
+  ],
+  "coverage": [
+    {
+      "scope": "integration",
+      "lineRate": "0.6720999999999999",
+      "branchRate": "0.503",
+      "linesCovered": "328",
+      "linesValid": "488",
+      "packages": [
+        {
+          "name": "OrderFlow.Api",
+          "lineRate": "0.46659999999999996",
+          "branchRate": "0.3625"
+        },
+        {
+          "name": "OrderFlow.Modules.Catalog",
+          "lineRate": "0.9605",
+          "branchRate": "0.8953"
+        }
+      ],
+      "productLineRate": "1",
+      "reportSha256": "48b66bb5f22dd06597456968ddfb12c1d330ef88e73d5280060e43848539a57f"
+    },
+    {
+      "scope": "unit",
+      "lineRate": "0.10339999999999999",
+      "branchRate": "0.6046",
+      "linesCovered": "21",
+      "linesValid": "203",
+      "packages": [
+        {
+          "name": "OrderFlow.Modules.Catalog",
+          "lineRate": "0.10339999999999999",
+          "branchRate": "0.6046"
+        }
+      ],
+      "productLineRate": "1",
+      "reportSha256": "dd2a659dc95967230ed19a3c12515bb1c2a115a8b37f2129ce6df89a3f81547c"
+    },
+    {
+      "scope": "interface",
+      "lineRate": "0.9565",
+      "branchRate": "0.8636",
+      "linesCovered": "66",
+      "linesValid": "69",
+      "packages": [
+        {
+          "name": "src",
+          "lineRate": "1",
+          "branchRate": "1"
+        },
+        {
+          "name": "src.features.products",
+          "lineRate": "0.9558",
+          "branchRate": "0.8636"
+        }
+      ],
+      "productLineRate": null,
+      "reportSha256": "419686bead9576d5501d40765b4c655e97dded22e4a4a37e03c07307d176605d"
+    }
+  ]
+}

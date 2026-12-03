@@ -1,61 +1,112 @@
 # Remote CI Validation
 
-Status: **execution authorized; initial publication in preparation**. Date: 2026-12-03. Local Foundation validation is complete. Remote runs and branch-enforcement outcomes are recorded only after they actually occur.
+Verified on **2026-12-03** against the real public repository [DanielMeirelesSi/orderflow](https://github.com/DanielMeirelesSi/orderflow). The Foundation passed GitHub Actions. An unchanged test suite detected an intentional business regression, the active ruleset blocked the owner's PR, and restoring the exact baseline produced successful checks and a `CLEAN` merge state. No defective revision was merged or submitted to a merge operation.
 
-## Repository and authorization
+## Publication and privacy
 
-Repository: [DanielMeirelesSi/orderflow](https://github.com/DanielMeirelesSi/orderflow), public, default branch `main`. The owner explicitly authorized MIT attribution `DanielMeirelesSi`, portable GitHub CLI 2.106.0, secure official authentication, this repository's commits/pushes, Actions, protection rules and controlled regression/correction PR experiments. No deployment, spending, global configuration change, unrelated repository change or bypass is authorized.
+The owner approved MIT attribution `2026 DanielMeirelesSi`, portable GitHub CLI 2.106.0, secure authentication, repository creation, this mission's commits/pushes, Actions, main protection and controlled experiments. No deployment, spending, global configuration change, unrelated repository change or bypass was performed. No application dependency or feature was added.
 
-The empty repository was created and its identity, public visibility and default branch were verified through GitHub's API. The README badge points to that actual repository and `ci.yml`; it does not assert a fabricated passing status.
+Initial commit: [882fd98540d74801a2de963aaf80ae5e26ce232b](https://github.com/DanielMeirelesSi/orderflow/commit/882fd98540d74801a2de963aaf80ae5e26ce232b), 94 reviewed files, approved MIT license and real workflow badge. The [initial publication inventory](publication-inventory.json) is a dated snapshot; later documentation edits do not retain those original hashes. Public text was normalized to UTF-8 LF without changing behavior.
 
-## Pre-publication review
+Review covered source, tests, migrations, scripts, configuration, locks, docs and evidence. Workstation paths and unnecessary local identifiers were removed. `.env`, `.tools`, dependencies, caches, bin/obj/dist and raw local reports remain ignored. `.env.example` contains placeholders. New evidence contains public run/check/artifact metadata and sanitized report aggregates; billing screenshots, customer identifiers and credentials are excluded. [Earlier pre-publication snapshot](evidence/prepublication-review.json).
 
-The approved review covered every non-ignored candidate: source, tests, migrations, scripts, configuration, manifests/locks, docs and sanitized evidence. A workstation absolute path and unnecessary local process identifier were removed. Actual private/generated paths remain ignored: `.env`, `.tools`, caches, installed dependencies, bin/obj/dist and raw reports in `artifacts`. `.env.example` contains placeholders.
+All four official Action release/SHA pairs were revalidated upstream. The 261 npm lock entries matched provenance; four NuGet locks contained 83 unique package identities and reviewed hashes. Broader tool inventories have a different scope. Independent static review found no actionable P1/P2 publication blocker. No new scanner or dependency was installed.
 
-Independent static review found no actionable P1/P2 publication blocker. The four official Action version/SHA pairs were revalidated upstream. All 261 npm lock entries matched their provenance inventory; the four NuGet locks contained 83 unique identities with hashes and matching inventory entries. No application dependency was added. The broader tool/package inventory has a different documented scope.
+## Pipeline and local equivalence
 
-Existing raw Foundation TRX/JUnit files were inspected: 23 domain, 32 PostgreSQL integration, 12 interface and 6 native HTTP cases passed. These are prior local executions, not new remote runs. Historical one-use image/persistence checks remain identified as prior-session evidence. See [Foundation verification](foundation-verification.md) and [pre-publication review snapshot](evidence/prepublication-review.json).
-
-The [publication inventory](publication-inventory.json) is revalidated before the first commit, including the approved LICENSE, badge, this document and new sanitized metadata. Its own hash is excluded to avoid self-reference. The initial business/test C# sources are separately captured so the controlled regression can be restored exactly.
-
-## Authentication and free resources
-
-The portable CLI archive matched the approved official SHA-256; Authenticode identified GitHub, Inc. with a valid signature. Authentication used GitHub's official browser/device flow. During login, write denial on the project-local config directory prevented plaintext fallback. The CLI then confirmed `tokenSource=keyring`; no token field/value was persisted to config, and only that directory's original permissions were restored. Git credential use will be command-scoped, without changing global Git configuration. No credential is printed or committed.
-
-Free-resource gate passed before any push-triggered CI: the repository is public, standard Ubuntu runners and public-repository rulesets are available on GitHub Free, and the owner-provided Actions UI showed **0 GB storage used / 0.5 GB included** on 2026-12-03. Screenshots and billing/customer identifiers are not published. Remote artifact sizes will be monitored against a conservative 50 MB mission budget inside that allowance; retention is seven days, and no cache, package, deployment or image publication is configured. [Sanitized publication context](evidence/remote-ci/publication-context.json).
-
-## Actual pipeline architecture
-
-| Job | Definition |
+| Job | Actual verification |
 | --- | --- |
-| Backend | Independent `ubuntu-24.04`; 15-minute timeout; SDK 10.0.404; isolated PostgreSQL 18.7 service. Shared verifier performs locked restore, formatting/analyzers, Release build, unit and real-PostgreSQL HTTP tests; TRX/Cobertura reports. |
-| Frontend | Independent `ubuntu-24.04`; 10-minute timeout; Node 24.23.0/npm 11.21.3. Shared verifier performs locked installation with hooks disabled, formatting/lint/types, production build, Vitest/JUnit/coverage and actual loopback HTTP/JUnit server tests. |
-| CI / Required | Two-minute timeout, `if: always()`, depends on both jobs; succeeds only when both mandatory job results are exactly `success`. |
+| Backend | `ubuntu-24.04`, 15-minute timeout, SDK 10.0.404, PostgreSQL 18.7 service pinned by digest. Shared `Verify-Backend.ps1`: locked restore, formatting/analyzers, Release build, domain unit and real PostgreSQL HTTP integration tests; TRX/Cobertura. |
+| Frontend | `ubuntu-24.04`, 10-minute timeout, Node 24.23.0/npm 11.21.3. Shared `Verify-Frontend.ps1`: locked npm installation with hooks disabled, formatting, ESLint, TypeScript, production build, Vitest/JUnit/coverage and native HTTP server/proxy tests. |
+| CI / Required | Two-minute timeout, `if: always()`, depends on both jobs. Shared `Check-QualityGate.ps1` succeeds only when both job results equal `success`. |
 
-Triggers are pushes to `main` and PRs targeting it. Permissions are `contents: read`; checkout credentials are not persisted; four official Actions are pinned to verified full SHAs. Concurrency cancels obsolete PR runs. Report uploads use `if: always()` and explicit TRX/JUnit/Cobertura/LCOV paths, not logs, environments, caches or general directories. No `continue-on-error` masks failure. Interface HTTP mocks are not E2E tests.
+Local verification and CI use the same scripts. CI uses neither `-SkipRestore` nor `-SkipInstall`. Triggers cover PRs to main and main pushes, without path filters. Permissions are `contents: read`; checkout credential persistence is disabled; official Actions use full verified SHA pins. Obsolete PR runs are cancelled. No `continue-on-error` masks failures. Both verifiers preserve an earlier test failure while executing the next test group; B demonstrates this remotely.
 
-## Execution ledger
+The PostgreSQL service uses ephemeral runner-local trust authentication, with no reusable database password, separately from development data. No image is published or deployed. The frontend server remains the approved Node built-in `node:http`, without another server package/image.
 
-| Stage | Commit/run/PR evidence | Current result |
-| --- | --- | --- |
-| Initial main publication / experiment A | Not pushed at this document snapshot. | Pending first real workflow. |
-| Backend, Frontend and final gate | No observed run URLs yet. | No claimed remote result. |
-| Job durations and remote tests/coverage | Not observed. | Pending downloaded logs/reports. |
-| Artifacts | Not generated remotely. | Names, IDs, sizes, expiry and digests will be recorded. |
-| Main protection | Not configured yet. | Will use the observed final check identity and GitHub App origin. |
-| Experiment B: regression | Validation branch/PR not yet created. | Pending original-assertion failure and owner-authenticated blocked state. |
-| Experiment C: correction | Not executed. | Pending green current-head checks and unblocked merge state. |
+Artifacts upload with `if: always()`, explicit TRX/JUnit/Cobertura/LCOV paths and seven-day retention. Environments, general logs, caches and `.env` are not upload targets. Domain unit, real PostgreSQL HTTP integration, React with simulated HTTP, and real native-server HTTP suites remain separate. Simulated HTTP tests are not E2E.
 
-## Main protection and controlled experiments
+## Real runs and tests
 
-After experiment A, activate a repository branch ruleset on exactly `refs/heads/main`: require a PR, zero second-person approvals, the successful observed final check/App, an up-to-date branch, no force pushes/deletion and an empty bypass list. Read back the active applied rules; do not infer enforcement merely from a workflow file. Owner administrative authority will not be used to bypass the policy.
+Durations are completed job intervals from GitHub's API, not billed minutes. Elapsed time uses creation to final update, including orchestration.
 
-For experiment B, capture main's SHA, create `ci/remote-validation`, remove SKU trimming from the business implementation while retaining the original assertion, and open a PR with a genuine experiment-documentation change. Observe the failed original test, failed Backend/final check, active policy and owner-authenticated `BLOCKED` merge state. Never attempt a potentially successful merge of faulty code.
+| Experiment | Commit | Run | Backend | Frontend | Required | Elapsed | Result |
+| --- | --- | --- | ---: | ---: | ---: | ---: | --- |
+| A: main baseline | `882fd98540d74801a2de963aaf80ae5e26ce232b` | [47113055412](https://github.com/DanielMeirelesSi/orderflow/actions/runs/47113055412) | 75 s | 27 s | 9 s | 89 s | All jobs succeeded |
+| B: SKU regression | `633ba3e962f13685506627624c32b28b98876026` | [47114153207](https://github.com/DanielMeirelesSi/orderflow/actions/runs/47114153207) | 94 s | 35 s | 8 s | 110 s | Backend/final gate failed; Frontend succeeded |
+| C: baseline restored | `37b7fd89060c75505b008ddff8f90c140d9cf878` | [47114660212](https://github.com/DanielMeirelesSi/orderflow/actions/runs/47114660212) | 76 s | 21 s | 19 s | 101 s | All jobs succeeded |
 
-For C, restore the exact approved business source on the same branch. Keep the meaningful documentation diff so a zero-diff/closed PR cannot be mistaken for merge eligibility. Confirm current-head checks pass, the branch is current and merge state becomes unblocked; compare business/test hashes against baseline. Preserve the experiment history. Main remains healthy and free of artificial business changes; final documentation follows the protected PR process.
+Full job/step timing, check identity, SHA, artifact IDs/digests/sizes/expiry: [A metadata](evidence/remote-ci/initial-main.json), [B metadata](evidence/remote-ci/regression.json), [C metadata](evidence/remote-ci/correction.json). Logs and downloaded reports were inspected locally; raw copies are not committed. Published aggregates come from downloaded Actions artifacts, not the badge.
 
-## Costs, limitations and next steps
+| Test group | A pass/fail | B pass/fail | C pass/fail |
+| --- | ---: | ---: | ---: |
+| Domain unit | 23 / 0 | 22 / 1 | 23 / 0 |
+| Real PostgreSQL HTTP integration | 32 / 0 | 30 / 2 | 32 / 0 |
+| React, HTTP simulated | 12 / 0 | 12 / 0 | 12 / 0 |
+| Native HTTP server/proxy | 6 / 0 | 6 / 0 | 6 / 0 |
+| Total | **73 / 0** | **70 / 3** | **73 / 0** |
 
-No paid service, larger runner, server, plan upgrade, deployment or spending-limit change is used. The current observed account UI showed zero Actions billable use before execution, and report storage fits the confirmed free allowance. This is not a claim to have queried a post-run invoice: actual runner durations and artifact bytes will be recorded separately. [GitHub billing](https://docs.github.com/en/billing/concepts/product-billing/github-actions).
+B removed only `Trim()` from SKU normalization. No assertion changed. Failures were `Create_normalizes_sku_and_name_and_generates_identity`, `Create_returns_normalized_persisted_product_and_location`, and `Concurrent_equivalent_skus_create_exactly_one_row`. Both backend suites ran despite the unit failure. [A reports](evidence/remote-ci/initial-main-reports.json), [B reports](evidence/remote-ci/regression-reports.json), [C reports](evidence/remote-ci/correction-reports.json).
 
-The remaining work is the real GitHub execution, any demonstrated runner-compatibility correction without weaker checks, active protection and the two controlled PR states. The local browser-automation limitation remains documented in the Foundation report. No new scanner or E2E framework was introduced.
+## Actual coverage
+
+Successful A/C measurements agree with historical local evidence. Duplicate backend Cobertura copies were deduplicated by SHA-256, not summed.
+
+| Scope | Lines | Branches | Interpretation |
+| --- | ---: | ---: | --- |
+| Product class, unit | 100% | Underlying report | Critical class, not whole module |
+| Full Catalog module, unit | 10.34% (21/203) | 60.46% | Unit suite does not execute persistence/HTTP infrastructure |
+| Catalog module, integration | 96.05% | 89.53% | Real PostgreSQL HTTP integration |
+| API assembly, integration | 46.66% | 36.25% | Includes CLI/generated/error paths outside the scenarios |
+| Whole backend, integration | 67.21% (328/488) | 50.30% | Raw integration aggregate, not merged unit/integration coverage |
+| React application | 95.65% (66/69) | 86.36% | HTTP simulated |
+
+Native-server tests produce JUnit without a separate coverage percentage. No arbitrary threshold or coverage-only test was added. Coverage does not establish correctness: B still covered every Product line while violating behavior.
+
+## Active protection and owner enforcement
+
+[Ruleset 28659240](https://github.com/DanielMeirelesSi/orderflow/rules/28659240), `main-protection`, was created after A, then read back using the ruleset and applied-main-rules endpoints.
+
+- Target exactly `refs/heads/main`; enforcement `active`; bypass actors `[]`.
+- Pull request required; zero second-person approvals for this individual project.
+- Required **`CI / Required`**, integration ID **15368**, slug **`github-actions`**, selected from A's actual check.
+- Strict up-to-date requirement; force push and deletion blocked.
+
+[Policy and applied rules](evidence/remote-ci/main-protection.json). All 16 local success/failure/cancelled/skipped input pairs were rechecked: only success/success exits zero. [Local matrix](evidence/remote-ci/gate-local-recheck.json). Remote A/B/C prove success/failure behavior; no remote cancellation/skip experiment is claimed.
+
+The same [experiment PR #1](https://github.com/DanielMeirelesSi/orderflow/pull/1) moved through these owner-authenticated states while main stayed at `882fd98540d74801a2de963aaf80ae5e26ce232b`:
+
+| Observation | Head | Check rollup | Merge state | Policy |
+| --- | --- | --- | --- | --- |
+| B after failed run | `633ba3e962f13685506627624c32b28b98876026` | `FAILURE` | **`BLOCKED`** / REST `blocked` | Active; no bypass |
+| C after successful run | `37b7fd89060c75505b008ddff8f90c140d9cf878` | `SUCCESS` | **`CLEAN`** / REST `clean` | Same active rules |
+
+[Blocked snapshot](evidence/remote-ci/regression-pr-state.json), [unblocked snapshot](evidence/remote-ci/correction-pr-state.json). C was open, non-draft, up to date, with eight meaningful documentation/evidence files changed. It was not an empty or closed PR. `mergeable: MERGEABLE` only means no conflicts and was also true during B; enforcement is established by `mergeStateStatus`, the required check and applied rules. No defective merge mutation was attempted.
+
+C restored all 14 approved C# source/test files byte-for-byte. Comparison of every `src`, `tests`, `apps`, `scripts` and `.github` path against the initial baseline produced no executable diff. [Hashes and scope](evidence/remote-ci/business-baseline.json). The experiment branch/PR history preserve B/C without merging experiment code. Current documentation and evidence use a separate documentation-only PR through the same protection rules.
+
+## Artifacts, free resources and costs
+
+| Run | Backend bytes | Frontend bytes | Total |
+| --- | ---: | ---: | ---: |
+| A | 31,589 | 3,496 | 35,085 B |
+| B | 33,072 | 3,493 | 36,565 B |
+| C | 31,473 | 3,490 | 34,963 B |
+
+A/B/C retained **106,613 bytes** (about 104.1 KiB). Each run record includes real artifact IDs, SHA-256 digests, sizes and expiry. Additional documentation-verification runs are linked in the final handoff and GitHub history. Reports expire after seven days; sanitized summaries and workflow/PR history remain.
+
+Before the first push, the owner's Actions UI showed **US$0 billable usage, 0 GB used / 0.5 GB included** on GitHub Free. Standard Ubuntu runners in this public repository are free, and public-repository rulesets are available on Free. Artifact sizes are monitored against a conservative 50 MB mission budget within that allowance. No cache, larger runner, plan upgrade, package/image publication, server or paid resource was enabled. [Context](evidence/remote-ci/publication-context.json), [official Actions billing](https://docs.github.com/en/billing/concepts/product-billing/github-actions), [ruleset availability](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets).
+
+This is not a post-run invoice assertion: billing API access required an additional account scope, which was not requested. Runner intervals and artifact bytes are measured separately; artifact size is not GB-hour billing, and account reporting can lag.
+
+## Authentication, findings and limitations
+
+The approved CLI ZIP matched official SHA-256 `d406f442ca0baa3d3e9c695e9cded1aa48e67dad3294b8947e5ab84f980b4844`; Authenticode was valid for GitHub, Inc. Official browser/device authentication confirmed `tokenSource=keyring`. A temporary write barrier on project-local configuration prevented plaintext fallback; its original permissions were restored. Git credential helpers were command-scoped. No token was printed or committed and global Git settings were not changed.
+
+The first device code expired and was renewed. The billing API lacked the necessary account scope, so the owner supplied Actions UI evidence without expanding scopes or sharing credentials. A private report-aggregation helper needed explicit XML `DocumentElement` handling for the Cobertura doctype; application code, reports and checks were unaffected.
+
+No runner compatibility fix was needed: the approved code passed Linux on its first run. B's intentional behavior change was restored in C. No check, assertion, workflow permission or dependency was weakened.
+
+The earlier [Foundation report](foundation-verification.md) remains dated local evidence. Browser visual QA is still limited by unavailable automation runtimes; interface/HTTP tests are not browser E2E. Production authentication/TLS, database privilege design, deployment and further business modules remain future work. Hosted Ubuntu labels receive updates; package/tool locks do not pin the entire OS image.
+
+Final documentation integration requires a successful current-head check on the protected documentation PR. The run triggered by the commit containing this report cannot be embedded into its own commit without another publication; those subsequent run links are supplied in the handoff and GitHub history. Next product work is stock ownership/reservation with concurrent transaction tests, under separately defined scope.

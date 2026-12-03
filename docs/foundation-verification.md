@@ -2,6 +2,8 @@
 
 Date: 2026-12-02, America/Sao_Paulo. Scope: local Foundation implementation. No remote GitHub workflow, branch-protection change, commit, push, repository creation or deployment was performed.
 
+This is the historical local-delivery snapshot. Publication, actual GitHub Actions runs and main protection were subsequently verified on 2026-12-03; see [Remote CI Validation](remote-ci-verification.md) for the current remote evidence. The local results below are not presented as new remote executions.
+
 ## 1. Implemented behavior
 
 - Monorepo with an ASP.NET Core host, Catalog module, React/TypeScript interface and separate unit/HTTP integration/interface test projects.
@@ -136,7 +138,7 @@ The verification wrappers retain an earlier test failure while still running the
 
 The final gate's 16 local combinations all produced the expected exit code. [Gate evidence](evidence/quality-gate.json). Hosted runner images still receive OS updates; pinning an Ubuntu label is not bit-for-bit OS reproducibility.
 
-**Remote workflow execution, artifact uploads, required-check selection and actual merge blocking have not been validated.** No repository was published for this mission.
+At this local-delivery snapshot, remote workflow execution, artifact uploads, required-check selection and merge blocking had not been validated. Those checks were subsequently completed in [Remote CI Validation](remote-ci-verification.md).
 
 ## 8. Risks, limits and corrected intermediate failures
 
@@ -155,7 +157,7 @@ The final gate's 16 local combinations all produced the expected exit code. [Gat
 
 The [README](../README.md) contains the complete fresh-start, native-debug, migration, container and verification commands. The running container endpoints are:
 
-- UI: `http://127.0.0.1:8080`
+- UI: `http://localhost:8080`
 - API: `http://127.0.0.1:5080/api/products`
 - Liveness/readiness: `http://127.0.0.1:5080/health/live` and `/health/ready`
 - OpenAPI: `http://127.0.0.1:5080/openapi/v1.json`
@@ -164,4 +166,4 @@ Development PostgreSQL is loopback 55432; test PostgreSQL is 55433. The API/web 
 
 ## 10. Recommended next step
 
-First, after explicit publication authorization, run this workflow on GitHub and configure **CI / Required** as a required check, validating a failing PR and actual merge blocking. Then implement stock ownership/reservation with real concurrent transaction tests. Introduce messaging only when that workflow gives it a concrete purpose.
+The originally recommended remote validation was subsequently authorized and completed; see [the remote report](remote-ci-verification.md). Next, define stock ownership/reservation with real concurrent transaction tests. Introduce messaging only when that workflow gives it a concrete purpose.

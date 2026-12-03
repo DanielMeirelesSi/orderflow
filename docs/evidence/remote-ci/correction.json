@@ -1,0 +1,269 @@
+{
+  "label": "correction",
+  "repository": "DanielMeirelesSi/orderflow",
+  "id": 47114660212,
+  "url": "https://github.com/DanielMeirelesSi/orderflow/actions/runs/47114660212",
+  "workflow": "CI",
+  "event": "pull_request",
+  "headSha": "37b7fd89060c75505b008ddff8f90c140d9cf878",
+  "headBranch": "ci/remote-validation",
+  "runNumber": 3,
+  "attempt": 1,
+  "status": "completed",
+  "conclusion": "success",
+  "createdAt": "2026-12-03T13:20:25Z",
+  "startedAt": "2026-12-03T13:20:25Z",
+  "updatedAt": "2026-12-03T13:22:06Z",
+  "observedAt": "2026-12-03T13:22:25.6501438+00:00",
+  "jobs": [
+    {
+      "id": 144282289892,
+      "name": "Frontend",
+      "url": "https://github.com/DanielMeirelesSi/orderflow/actions/runs/47114660212/job/144282289892",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-03T13:20:28Z",
+      "completedAt": "2026-12-03T13:20:49Z",
+      "durationSeconds": 21.0,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:20:29Z",
+          "completedAt": "2026-12-03T13:20:30Z"
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:20:30Z",
+          "completedAt": "2026-12-03T13:20:31Z"
+        },
+        {
+          "name": "Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:20:31Z",
+          "completedAt": "2026-12-03T13:20:36Z"
+        },
+        {
+          "name": "Verify frontend",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:20:36Z",
+          "completedAt": "2026-12-03T13:20:45Z"
+        },
+        {
+          "name": "Retain frontend test and coverage reports",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:20:45Z",
+          "completedAt": "2026-12-03T13:20:47Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:20:47Z",
+          "completedAt": "2026-12-03T13:20:47Z"
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:20:47Z",
+          "completedAt": "2026-12-03T13:20:47Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:20:47Z",
+          "completedAt": "2026-12-03T13:20:47Z"
+        }
+      ]
+    },
+    {
+      "id": 144282290627,
+      "name": "Backend",
+      "url": "https://github.com/DanielMeirelesSi/orderflow/actions/runs/47114660212/job/144282290627",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-03T13:20:28Z",
+      "completedAt": "2026-12-03T13:21:44Z",
+      "durationSeconds": 76.0,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:20:29Z",
+          "completedAt": "2026-12-03T13:20:31Z"
+        },
+        {
+          "name": "Initialize containers",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:20:31Z",
+          "completedAt": "2026-12-03T13:20:45Z"
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:20:45Z",
+          "completedAt": "2026-12-03T13:20:47Z"
+        },
+        {
+          "name": "Run actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:20:47Z",
+          "completedAt": "2026-12-03T13:20:48Z"
+        },
+        {
+          "name": "Verify backend",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:20:48Z",
+          "completedAt": "2026-12-03T13:21:41Z"
+        },
+        {
+          "name": "Retain backend test and coverage reports",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:21:41Z",
+          "completedAt": "2026-12-03T13:21:42Z"
+        },
+        {
+          "name": "Post Run actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:21:42Z",
+          "completedAt": "2026-12-03T13:21:42Z"
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:21:42Z",
+          "completedAt": "2026-12-03T13:21:42Z"
+        },
+        {
+          "name": "Stop containers",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:21:42Z",
+          "completedAt": "2026-12-03T13:21:42Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:21:42Z",
+          "completedAt": "2026-12-03T13:21:43Z"
+        }
+      ]
+    },
+    {
+      "id": 144283105379,
+      "name": "CI / Required",
+      "url": "https://github.com/DanielMeirelesSi/orderflow/actions/runs/47114660212/job/144283105379",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-03T13:21:47Z",
+      "completedAt": "2026-12-03T13:22:06Z",
+      "durationSeconds": 19.0,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:21:48Z",
+          "completedAt": "2026-12-03T13:21:50Z"
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:21:50Z",
+          "completedAt": "2026-12-03T13:21:56Z"
+        },
+        {
+          "name": "Require every mandatory job",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:21:56Z",
+          "completedAt": "2026-12-03T13:22:04Z"
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:22:04Z",
+          "completedAt": "2026-12-03T13:22:04Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-03T13:22:04Z",
+          "completedAt": "2026-12-03T13:22:04Z"
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 15724640793,
+      "name": "frontend-reports",
+      "sizeBytes": 3490,
+      "digest": "sha256:4783064d494c3c4fe20c2db39ce9313642bdc57d9eff0a70938a9d3e116243fe",
+      "expired": false,
+      "createdAt": "2026-12-03T13:20:46Z",
+      "expiresAt": "2026-12-10T13:20:46Z"
+    },
+    {
+      "id": 15724515983,
+      "name": "backend-reports",
+      "sizeBytes": 31473,
+      "digest": "sha256:2a89260cf131954b11121239aba0b208b7e3e361db9c0c10806bf748e39c2578",
+      "expired": false,
+      "createdAt": "2026-12-03T13:21:42Z",
+      "expiresAt": "2026-12-10T13:21:41Z"
+    }
+  ],
+  "checkRuns": [
+    {
+      "id": 144283105379,
+      "name": "CI / Required",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/DanielMeirelesSi/orderflow/actions/runs/47114660212/job/144283105379",
+      "appId": 15368,
+      "appSlug": "github-actions",
+      "headSha": "37b7fd89060c75505b008ddff8f90c140d9cf878"
+    },
+    {
+      "id": 144282290627,
+      "name": "Backend",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/DanielMeirelesSi/orderflow/actions/runs/47114660212/job/144282290627",
+      "appId": 15368,
+      "appSlug": "github-actions",
+      "headSha": "37b7fd89060c75505b008ddff8f90c140d9cf878"
+    },
+    {
+      "id": 144282289892,
+      "name": "Frontend",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/DanielMeirelesSi/orderflow/actions/runs/47114660212/job/144282289892",
+      "appId": 15368,
+      "appSlug": "github-actions",
+      "headSha": "37b7fd89060c75505b008ddff8f90c140d9cf878"
+    }
+  ]
+}

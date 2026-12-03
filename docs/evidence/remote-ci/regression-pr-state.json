@@ -1,0 +1,36 @@
+{
+  "observedAt": "2026-12-03T13:19:31.2119192+00:00",
+  "authenticatedViewer": "DanielMeirelesSi",
+  "pullRequest": {
+    "url": "https://github.com/DanielMeirelesSi/orderflow/pull/1",
+    "number": 1,
+    "state": "OPEN",
+    "headRefOid": "633ba3e962f13685506627624c32b28b98876026",
+    "baseRefOid": "882fd98540d74801a2de963aaf80ae5e26ce232b",
+    "headRefName": "ci/remote-validation",
+    "baseRefName": "main",
+    "mergeable": "MERGEABLE",
+    "mergeStateStatus": "BLOCKED",
+    "reviewDecision": null,
+    "isDraft": false,
+    "commits": {
+      "nodes": [
+        {
+          "commit": {
+            "oid": "633ba3e962f13685506627624c32b28b98876026",
+            "statusCheckRollup": {
+              "state": "FAILURE"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "mainSha": "882fd98540d74801a2de963aaf80ae5e26ce232b",
+  "changedFiles": 4,
+  "mergeableState": "blocked",
+  "policyId": 28659240,
+  "policyEnforcement": "active",
+  "bypassActors": [],
+  "mergeAttempted": false
+}

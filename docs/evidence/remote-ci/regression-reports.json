@@ -1,0 +1,98 @@
+{
+  "runId": 47114153207,
+  "url": "https://github.com/DanielMeirelesSi/orderflow/actions/runs/47114153207",
+  "source": "Downloaded GitHub Actions TRX, JUnit and Cobertura artifacts; duplicate Cobertura copies deduplicated by SHA-256",
+  "tests": [
+    {
+      "suite": "integration",
+      "total": 32,
+      "passed": 30,
+      "failed": 2,
+      "failedTests": [
+        "OrderFlow.Api.IntegrationTests.CatalogApiTests.Create_returns_normalized_persisted_product_and_location",
+        "OrderFlow.Api.IntegrationTests.CatalogApiTests.Concurrent_equivalent_skus_create_exactly_one_row"
+      ]
+    },
+    {
+      "suite": "unit",
+      "total": 23,
+      "passed": 22,
+      "failed": 1,
+      "failedTests": [
+        "OrderFlow.Catalog.UnitTests.ProductTests.Create_normalizes_sku_and_name_and_generates_identity"
+      ]
+    },
+    {
+      "suite": "interface-mocked-http",
+      "total": 12,
+      "passed": 12,
+      "failed": 0
+    },
+    {
+      "suite": "native-http-server",
+      "total": 6,
+      "passed": 6,
+      "failed": 0
+    }
+  ],
+  "coverage": [
+    {
+      "scope": "integration",
+      "lineRate": "0.6659",
+      "branchRate": "0.4907",
+      "linesCovered": "325",
+      "linesValid": "488",
+      "packages": [
+        {
+          "name": "OrderFlow.Api",
+          "lineRate": "0.46659999999999996",
+          "branchRate": "0.3625"
+        },
+        {
+          "name": "OrderFlow.Modules.Catalog",
+          "lineRate": "0.9458",
+          "branchRate": "0.8488"
+        }
+      ],
+      "productLineRate": "1",
+      "reportSha256": "021f53e7cf6d2798185c0ce0b445eabb3180ab239e39d8ed5ed80b23e2cd6925"
+    },
+    {
+      "scope": "unit",
+      "lineRate": "0.10339999999999999",
+      "branchRate": "0.5581",
+      "linesCovered": "21",
+      "linesValid": "203",
+      "packages": [
+        {
+          "name": "OrderFlow.Modules.Catalog",
+          "lineRate": "0.10339999999999999",
+          "branchRate": "0.5581"
+        }
+      ],
+      "productLineRate": "1",
+      "reportSha256": "bf1b65341a9607c8d1ddd74491bca55f430c7f2e25c6722dfcdb7e9cff9a014a"
+    },
+    {
+      "scope": "interface",
+      "lineRate": "0.9565",
+      "branchRate": "0.8636",
+      "linesCovered": "66",
+      "linesValid": "69",
+      "packages": [
+        {
+          "name": "src",
+          "lineRate": "1",
+          "branchRate": "1"
+        },
+        {
+          "name": "src.features.products",
+          "lineRate": "0.9558",
+          "branchRate": "0.8636"
+        }
+      ],
+      "productLineRate": null,
+      "reportSha256": "93188642cc8ab81b0607af72075ceab6bba31bd5b866a32493dc5950c2e7892a"
+    }
+  ]
+}
