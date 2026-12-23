@@ -2,6 +2,7 @@
   <Folder Name="/src/">
     <Project Path="src/OrderFlow.Api/OrderFlow.Api.csproj" />
     <Project Path="src/OrderFlow.Modules.Catalog/OrderFlow.Modules.Catalog.csproj" />
+    <Project Path="src/OrderFlow.Modules.Inventory/OrderFlow.Modules.Inventory.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/OrderFlow.Catalog.UnitTests/OrderFlow.Catalog.UnitTests.csproj" />

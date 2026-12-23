@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-03",
+  "workstationOrTokenPatternMatches": 0,
+  "changedFileCount": 48,
+  "stagedFiles": 0,
+  "jsonXmlValid": true,
+  "normalizedPaths": [
+    "docs/evidence/inventory/model-consistency.json",
+    "src/OrderFlow.Api/packages.lock.json",
+    "src/OrderFlow.Modules.Inventory/packages.lock.json",
+    "src/OrderFlow.Modules.Inventory/Persistence/Migrations/20261203143808_InitialInventory.cs",
+    "src/OrderFlow.Modules.Inventory/Persistence/Migrations/20261203143808_InitialInventory.Designer.cs",
+    "src/OrderFlow.Modules.Inventory/Persistence/Migrations/InventoryDbContextModelSnapshot.cs",
+    "tests/OrderFlow.Api.IntegrationTests/packages.lock.json",
+    "tests/OrderFlow.Catalog.UnitTests/packages.lock.json"
+  ],
+  "credentialMatches": 0,
+  "markdownRelativeLinksValid": true,
+  "commitsCreated": 0,
+  "normalization": "UTF-8 LF only; executable semantics unchanged",
+  "binaryFiles": 0,
+  "publicationPerformed": false,
+  "scope": "Content scan snapshot before this evidence file and the final inventory were added; both generated evidence files checked separately afterward"
+}

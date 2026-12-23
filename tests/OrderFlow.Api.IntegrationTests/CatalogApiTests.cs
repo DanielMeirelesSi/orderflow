@@ -8,6 +8,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using Npgsql;
 using OrderFlow.Modules.Catalog.Persistence;
+using OrderFlow.Modules.Inventory.Persistence;
 
 namespace OrderFlow.Api.IntegrationTests;
 
@@ -17,7 +18,7 @@ public sealed class CatalogApiTests : IAsyncLifetime
     private readonly string _baseConnection = TestDatabase.ConnectionString();
     private WebApplicationFactory<Program> _factory = null!;
     private HttpClient _client = null!;
-    private string Connection => new NpgsqlConnectionStringBuilder(_baseConnection) { SearchPath = _schema }.ConnectionString;
+    private string Connection => new NpgsqlConnectionStringBuilder(_baseConnection) { SearchPath = _schema, Pooling = false }.ConnectionString;
 
     public async ValueTask InitializeAsync()
     {
@@ -27,7 +28,10 @@ public sealed class CatalogApiTests : IAsyncLifetime
         await command.ExecuteNonQueryAsync(TestContext.Current.CancellationToken);
         _factory = CreateFactory(Connection);
         await using (var scope = _factory.Services.CreateAsyncScope())
+        {
             await scope.ServiceProvider.GetRequiredService<CatalogDbContext>().Database.MigrateAsync(TestContext.Current.CancellationToken);
+            await scope.ServiceProvider.GetRequiredService<InventoryDbContext>().Database.MigrateAsync(TestContext.Current.CancellationToken);
+        }
         _client = _factory.CreateClient();
     }
 
@@ -141,7 +145,7 @@ public sealed class CatalogApiTests : IAsyncLifetime
         Assert.Equal(HttpStatusCode.OK, (await _client.GetAsync("/health/ready", TestContext.Current.CancellationToken)).StatusCode);
         await using var connection = new NpgsqlConnection(Connection);
         await connection.OpenAsync(TestContext.Current.CancellationToken);
-        await using (var command = new NpgsqlCommand("DROP TABLE products", connection))
+        await using (var command = new NpgsqlCommand("DROP TABLE products CASCADE", connection))
             await command.ExecuteNonQueryAsync(TestContext.Current.CancellationToken);
         Assert.Equal(HttpStatusCode.ServiceUnavailable, (await _client.GetAsync("/health/ready", TestContext.Current.CancellationToken)).StatusCode);
         Assert.Equal(HttpStatusCode.OK, (await _client.GetAsync("/health/live", TestContext.Current.CancellationToken)).StatusCode);
@@ -152,7 +156,7 @@ public sealed class CatalogApiTests : IAsyncLifetime
     {
         await using var connection = new NpgsqlConnection(Connection);
         await connection.OpenAsync(TestContext.Current.CancellationToken);
-        await using (var command = new NpgsqlCommand("DROP TABLE IF EXISTS products; DROP TABLE IF EXISTS \"__EFMigrationsHistory\"", connection))
+        await using (var command = new NpgsqlCommand("DROP TABLE IF EXISTS products CASCADE; DROP TABLE IF EXISTS \"__EFMigrationsHistory\"", connection))
             await command.ExecuteNonQueryAsync(TestContext.Current.CancellationToken);
         Assert.Equal(HttpStatusCode.ServiceUnavailable, (await _client.GetAsync("/health/ready", TestContext.Current.CancellationToken)).StatusCode);
     }

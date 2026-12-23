@@ -39,6 +39,13 @@ before(async () => {
           method: req.method,
           path: req.url,
           body: JSON.parse(body || '{}'),
+          ...(req.url.startsWith('/api/inventory/')
+            ? {
+                idempotencyKey: req.headers['idempotency-key'],
+                authorization: req.headers.authorization ?? null,
+                cookie: req.headers.cookie ?? null,
+              }
+            : {}),
         }),
       );
     });
@@ -85,6 +92,24 @@ test('proxies method, JSON body, query string, status and Location to the fixed 
     path: '/api/products?x=1',
     body: { sku: 'KEY-1' },
   });
+});
+
+test('forwards Inventory idempotency keys while filtering unrelated sensitive headers', async () => {
+  const response = await fetch(origin + '/api/inventory/reservations', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'Idempotency-Key': 'inventory-retry-1',
+      Authorization: 'Bearer synthetic-test-value',
+      Cookie: 'synthetic=test',
+    },
+    body: '{"quantity":2}',
+  });
+  assert.equal(response.status, 201);
+  const body = await response.json();
+  assert.equal(body.idempotencyKey, 'inventory-retry-1');
+  assert.equal(body.authorization, null);
+  assert.equal(body.cookie, null);
 });
 
 test('never exposes dotfiles, traversal, source files or unknown paths', async () => {

@@ -1,0 +1,12 @@
+[
+  {
+    "exitCode": 0,
+    "context": "CatalogDbContext",
+    "pendingModelChanges": false
+  },
+  {
+    "exitCode": 0,
+    "context": "InventoryDbContext",
+    "pendingModelChanges": false
+  }
+]

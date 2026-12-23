@@ -2,6 +2,7 @@
   <PropertyGroup><IsTestProject>true</IsTestProject><IsTestingPlatformApplication>false</IsTestingPlatformApplication><IsPackable>false</IsPackable><OutputType>Exe</OutputType></PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="../../src/OrderFlow.Modules.Catalog/OrderFlow.Modules.Catalog.csproj" />
+    <ProjectReference Include="../../src/OrderFlow.Modules.Inventory/OrderFlow.Modules.Inventory.csproj" />
     <PackageReference Include="xunit.v3" />
     <PackageReference Include="xunit.runner.visualstudio" PrivateAssets="all" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" />

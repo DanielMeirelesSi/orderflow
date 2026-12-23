@@ -1,0 +1,254 @@
+{
+  "scope": "Changed and new non-ignored files; this inventory excluded from its own hashes",
+  "status": "Local uncommitted review snapshot; no publication authorized",
+  "baselineSha": "0edef5349004e63e362ebdff3fb5c69e5309de71",
+  "files": [
+    {
+      "path": "apps/web/server.mjs",
+      "bytes": 4747,
+      "sha256": "24203f6bbddb3e4558a3dabb9055d0f350ad05728b8f1607dd846f5210f2cb59"
+    },
+    {
+      "path": "apps/web/server.test.mjs",
+      "bytes": 5140,
+      "sha256": "ee5e2b6351b924d74abf1a45665983579edb85f550aa946a62913cee09e3d4cb"
+    },
+    {
+      "path": "apps/web/src/features/inventory/api.ts",
+      "bytes": 7293,
+      "sha256": "1b3e6cfa18a64dbf5b62ebbaad1a4388d89bf8804287fc6cef39c778f6e98814"
+    },
+    {
+      "path": "apps/web/src/features/inventory/InventoryPanel.tsx",
+      "bytes": 14197,
+      "sha256": "0454975b6d838b68b13e46ef43bfaab43d80ccadfe6167cf06d47150cc47aada"
+    },
+    {
+      "path": "apps/web/src/features/inventory/pending.ts",
+      "bytes": 1228,
+      "sha256": "4f615a502106605e6c5812953b06e5f508834d02f78e7b01461a0c4bc4498483"
+    },
+    {
+      "path": "apps/web/src/features/products/ProductsPage.tsx",
+      "bytes": 8739,
+      "sha256": "a95ba5d53337dd90d56baa5d3124154855f3dc3d221ebb522bf6a915003a37d3"
+    },
+    {
+      "path": "apps/web/src/Inventory.test.tsx",
+      "bytes": 14485,
+      "sha256": "7254eb9e335d0bd7285d06f9e3e46acc7ecefc27cd2dd4bce80a9dadb1f5d10b"
+    },
+    {
+      "path": "apps/web/src/style.css",
+      "bytes": 5909,
+      "sha256": "6e8d7864bff768b7e13a474b966a2c92c2dd2674ee5ea63429b1b0f2826e1371"
+    },
+    {
+      "path": "compose.inventory.yaml",
+      "bytes": 980,
+      "sha256": "63499af6ccfc00ccac25c8b9bd06506dfe7ba67304446bae3830bf76157331e2"
+    },
+    {
+      "path": "docs/adr/0003-inventory-atomic-transactions.md",
+      "bytes": 3800,
+      "sha256": "8848ebe588a7d7298990598eb225ac2f8de6b4b66c207e3794464f45d31e6be2"
+    },
+    {
+      "path": "docs/architecture.md",
+      "bytes": 5876,
+      "sha256": "9edc188bb87ac548c9c9d52065fcc2e3c8d26f4e099ab009aa92c0ec79a1b653"
+    },
+    {
+      "path": "docs/evidence/inventory/container-browser.json",
+      "bytes": 4395,
+      "sha256": "a9bd2dc2b26745eefcf731bb6029be8c8fdd1e8d486ea082d3e62a4426f6a02e"
+    },
+    {
+      "path": "docs/evidence/inventory/local-scope-review.json",
+      "bytes": 1109,
+      "sha256": "6ecf0ab2211c4e9d8906be9bfb53cd17db5c5557001cba93e1ac758924f0b4a0"
+    },
+    {
+      "path": "docs/evidence/inventory/model-consistency.json",
+      "bytes": 197,
+      "sha256": "4bf4d7a7befc7cf9dac9ee23e4d2953a232c980277067da8c8a88b5e302870d3"
+    },
+    {
+      "path": "docs/evidence/inventory/remote-preservation.json",
+      "bytes": 604,
+      "sha256": "dbc77e94f273b03ac4c559a01221986d93f5b0de9ad06537f6abb87f7ad779a6"
+    },
+    {
+      "path": "docs/evidence/inventory/runtime-safety.json",
+      "bytes": 1472,
+      "sha256": "abf0a6800600cd48d97b5430aa661015ee676f0bdb997b1c9ab164d1a7d7ac6f"
+    },
+    {
+      "path": "docs/evidence/inventory/verification.json",
+      "bytes": 38167,
+      "sha256": "542e466ad9b0714f73670e6ce021d2b5fbbe82cf1d3598b2a45df92fffc4545e"
+    },
+    {
+      "path": "docs/inventory-design.md",
+      "bytes": 7670,
+      "sha256": "4d46e038c8513e0a6fb324ac63941305ef35a627ee219b50a46cac841df1395f"
+    },
+    {
+      "path": "docs/inventory-plan.md",
+      "bytes": 2334,
+      "sha256": "a7d93cd1e30b14c102795d5cb74ffb53e5231ab8bea4202d0a520043db51f442"
+    },
+    {
+      "path": "docs/inventory-verification.md",
+      "bytes": 19244,
+      "sha256": "383cf63f85278d9571cbe4c381d83abb90513c5db48d6b797301af9fa34232c7"
+    },
+    {
+      "path": "docs/requirements.md",
+      "bytes": 6289,
+      "sha256": "56eaa37f6b78cb6db9fb9c3b430a5511c624a08370124e68824038852e5a216a"
+    },
+    {
+      "path": "OrderFlow.slnx",
+      "bytes": 525,
+      "sha256": "bc8070371ad1e408097467d323602e17c748dc41e02bad34db544b915c22881f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 12041,
+      "sha256": "7fa2cb90b4145513948a2d451db345dca61c164f4c2728d29199334488c5f90d"
+    },
+    {
+      "path": "scripts/Start-InventoryPreview.ps1",
+      "bytes": 4720,
+      "sha256": "f9db1395d5c2fd8192de90ad462b61768d9e55c4e2c55c3b58f71f49e903a494"
+    },
+    {
+      "path": "src/OrderFlow.Api/ApiErrors.cs",
+      "bytes": 1362,
+      "sha256": "a8461b9c9693057fa7dc94736f77f0ddbf6a7cda7d6364d699510ef90cc32a7f"
+    },
+    {
+      "path": "src/OrderFlow.Api/Dockerfile",
+      "bytes": 1424,
+      "sha256": "3b9bd930cbcfe53cd9aba055ef161ff45d89bcfbdc7b232ddb4827c393abbf4f"
+    },
+    {
+      "path": "src/OrderFlow.Api/InventoryReadiness.cs",
+      "bytes": 1456,
+      "sha256": "0a4862692e4a7a6a91fa0f857b91263a50010c8b652a1032f7c538e014c4823b"
+    },
+    {
+      "path": "src/OrderFlow.Api/OrderFlow.Api.csproj",
+      "bytes": 432,
+      "sha256": "624da9943fcf5040fde42c057ad19f26a3fb53147cc2306b9714105323304f03"
+    },
+    {
+      "path": "src/OrderFlow.Api/packages.lock.json",
+      "bytes": 9989,
+      "sha256": "f1b865656cd846c7130f3de48406488f0c5c8a0132fca41e5bfc05b9f5aafe0f"
+    },
+    {
+      "path": "src/OrderFlow.Api/Program.cs",
+      "bytes": 2933,
+      "sha256": "c020bb02db068cf1e0da5c99099eae56b6b9e2bf43b3d17df3e46a5f31bc50fa"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/CatalogModule.cs",
+      "bytes": 703,
+      "sha256": "450c5bf725d58b73524e0d8016d3cfa95010d973077725e3fc5370a533234d1f"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Catalog/ICatalogProducts.cs",
+      "bytes": 925,
+      "sha256": "fa5f1348ab9059d45b3036ba639d40292385ba34ac046848ee58cace8537d184"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Inventory/InventoryContracts.cs",
+      "bytes": 947,
+      "sha256": "f121547ba0236445d131792e5383696d3e9c2c2254c8504eeeecb04303e9f941"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Inventory/InventoryEndpoints.cs",
+      "bytes": 6471,
+      "sha256": "1885cf6d61a8bac2ddc5743319b17a499bc235257b73ce2035944b92b38f3d68"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Inventory/InventoryModule.cs",
+      "bytes": 721,
+      "sha256": "6f0d22bb9e7390d1436b43efb37a4ab8f5a0403fffb95211264543fcc9183c9d"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Inventory/InventoryRules.cs",
+      "bytes": 1113,
+      "sha256": "bde529f0095c3660bfb565469f2c596d2c18c81064a67a4ca81d145edd32bc10"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Inventory/InventoryStore.cs",
+      "bytes": 7611,
+      "sha256": "b11a6f6dceb34fa4613b121f130210240f0a50f3a88dea0dfe038f81d6702ea5"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Inventory/OrderFlow.Modules.Inventory.csproj",
+      "bytes": 371,
+      "sha256": "d48ad47d4e05c060c93197d15ab11c89690c016de5e8e834f711589b835e61e9"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Inventory/packages.lock.json",
+      "bytes": 2188,
+      "sha256": "8124077547f3169f7734f33b0cb6c4e0a17b4850c694eeb126939fb7864ded9b"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Inventory/Persistence/InventoryDbContext.cs",
+      "bytes": 5503,
+      "sha256": "fd995c95d073a2f23de8c09c560a1db002b53574a4e937cbc22d6283a9509d9c"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Inventory/Persistence/Migrations/20261203143808_InitialInventory.cs",
+      "bytes": 7289,
+      "sha256": "b4959b5452cc7eb4ed69bd7f0649b5ff3b40a06b6d5fe59a1108e28907ecb69b"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Inventory/Persistence/Migrations/20261203143808_InitialInventory.Designer.cs",
+      "bytes": 8134,
+      "sha256": "c06fcdf2c09c2490c7cc0dddb84f02a1cf7d5f1b9a3bbafa8a9965921ad2669f"
+    },
+    {
+      "path": "src/OrderFlow.Modules.Inventory/Persistence/Migrations/InventoryDbContextModelSnapshot.cs",
+      "bytes": 8033,
+      "sha256": "e0adcbec97443887b4b91d215b06c21bbb44f9b5b545197b38d5997d21e6c3c5"
+    },
+    {
+      "path": "tests/OrderFlow.Api.IntegrationTests/CatalogApiTests.cs",
+      "bytes": 13588,
+      "sha256": "f2bf3ab59d1a95d2250b8738f64d45120e4d21d6f700eeb8b39d29db82207a75"
+    },
+    {
+      "path": "tests/OrderFlow.Api.IntegrationTests/InventoryApiTests.cs",
+      "bytes": 29367,
+      "sha256": "0c5aa1a343b9dfd4f5fc071e2f28dc2de564f8465b9fa373f23e143c5d1998a5"
+    },
+    {
+      "path": "tests/OrderFlow.Api.IntegrationTests/packages.lock.json",
+      "bytes": 26161,
+      "sha256": "16583ffd2d8a472a7711d9f8f3d28caaf83ad5455206fb3bdd613db6609f3c26"
+    },
+    {
+      "path": "tests/OrderFlow.Catalog.UnitTests/InventoryRulesTests.cs",
+      "bytes": 2042,
+      "sha256": "649843a1521c28bda3a84a2611adca4281a016151e8434947b8dc5e3b45d2811"
+    },
+    {
+      "path": "tests/OrderFlow.Catalog.UnitTests/OrderFlow.Catalog.UnitTests.csproj",
+      "bytes": 766,
+      "sha256": "fb36f67e8417d86cc32ae7437115e42b80a678b4ee60d7cfb84980aad80dd85e"
+    },
+    {
+      "path": "tests/OrderFlow.Catalog.UnitTests/packages.lock.json",
+      "bytes": 12999,
+      "sha256": "04e671b6f322b5063ec07ffdbd202887a852846ffc6b7d81b94dcbe23954869c"
+    }
+  ],
+  "candidateFileCountIncludingInventory": 50,
+  "date": "2026-12-03"
+}

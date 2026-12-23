@@ -25,7 +25,7 @@ internal static class ApiErrors
             {
                 400 => "Invalid request.",
                 415 => "Unsupported media type.",
-                503 => "Catalog is unavailable.",
+                503 => "Storage is unavailable.",
                 _ => "The request could not be completed."
             }).ExecuteAsync(context);
         }

@@ -5,6 +5,7 @@ ENV DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1
 COPY global.json NuGet.Config Directory.Build.props Directory.Packages.props ./
 COPY src/OrderFlow.Api/OrderFlow.Api.csproj src/OrderFlow.Api/packages.lock.json src/OrderFlow.Api/
 COPY src/OrderFlow.Modules.Catalog/OrderFlow.Modules.Catalog.csproj src/OrderFlow.Modules.Catalog/packages.lock.json src/OrderFlow.Modules.Catalog/
+COPY src/OrderFlow.Modules.Inventory/OrderFlow.Modules.Inventory.csproj src/OrderFlow.Modules.Inventory/packages.lock.json src/OrderFlow.Modules.Inventory/
 RUN dotnet restore src/OrderFlow.Api/OrderFlow.Api.csproj --locked-mode --configfile NuGet.Config
 COPY src/ src/
 RUN dotnet publish src/OrderFlow.Api/OrderFlow.Api.csproj -c Release --no-restore -o /out -p:UseAppHost=false
