@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import type { FormEvent } from 'react';
 import { createProduct, listProducts } from './api';
-import type { ProductPage } from './api';
+import type { Product, ProductPage } from './api';
+import InventoryPanel from '../inventory/InventoryPanel';
 
 const currency = new Intl.NumberFormat('pt-BR', {
   style: 'currency',
@@ -18,6 +19,7 @@ export default function ProductsPage() {
   const [notice, setNotice] = useState('');
   const [saving, setSaving] = useState(false);
   const pending = useRef(false);
+  const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
 
   useEffect(() => {
     const controller = new AbortController();
@@ -190,6 +192,7 @@ export default function ProductsPage() {
                         <th>Product</th>
                         <th>SKU</th>
                         <th className="price">Price</th>
+                        <th>Inventory</th>
                       </tr>
                     </thead>
                     <tbody>
@@ -201,6 +204,14 @@ export default function ProductsPage() {
                           </td>
                           <td className="price">
                             {currency.format(product.price)}
+                          </td>
+                          <td>
+                            <button
+                              aria-label={`Stock for ${product.sku}`}
+                              onClick={() => setSelectedProduct(product)}
+                            >
+                              Manage stock
+                            </button>
                           </td>
                         </tr>
                       ))}
@@ -231,6 +242,13 @@ export default function ProductsPage() {
             )}
           </section>
         </div>
+        {selectedProduct && (
+          <InventoryPanel
+            key={selectedProduct.id}
+            product={selectedProduct}
+            onClose={() => setSelectedProduct(null)}
+          />
+        )}
         <footer>
           OrderFlow <span>Order Management &amp; Processing Platform</span>
         </footer>

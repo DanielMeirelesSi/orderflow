@@ -4,18 +4,34 @@
 
 **Order Management & Processing Platform** — a modular monolith built to demonstrate verifiable software engineering through a small, working ecommerce workflow.
 
-Foundation implements a PostgreSQL-backed product catalog, a React interface, meaningful automated tests, containerized local execution and a reproducible CI definition. Orders, inventory reservations, payments, authentication, asynchronous processing and production deployment are future work.
+The approved Foundation implements a PostgreSQL-backed product catalog. The local Inventory extension adds transactional stock receipts, reservations, cancellation/confirmation, idempotency and movement history through API and React. Orders, payments, authentication, asynchronous processing and production deployment remain future work. Inventory changes are local and uncommitted pending publication authorization; the badge describes published main, not these unpublished changes.
 
 ## Architecture
 
 ```text
-Browser → React / Node static server → ASP.NET Core host → Catalog module → PostgreSQL
-                                      /health/live         product rules
-                                      /health/ready        EF Core + migrations
-                                      /openapi/v1.json     SKU unique constraint
+Browser → React / Node static server → ASP.NET Core host → Catalog / Inventory → PostgreSQL
+                                      /health/live         explicit ownership
+                                      /health/ready        separate migrations
+                                      /openapi/v1.json     atomic stock + history
 ```
 
-The host composes one Catalog module. Product rules and persistence belong to that module; there are no generic repositories, mediator pipelines or empty future modules. See [architecture](docs/architecture.md), [decisions](docs/adr/0001-modular-monolith.md) and [requirements](docs/requirements.md).
+Catalog owns products; Inventory owns balances, reservations, operation receipts and movements. Catalog's lookup contract uses the caller's connection/transaction without a second pool checkout during writes. See [architecture](docs/architecture.md), [Inventory decisions](docs/adr/0003-inventory-atomic-transactions.md) and [requirements](docs/requirements.md).
+
+## Try Inventory locally
+
+The current mission authorizes migrations only in the test database. Start the isolated preview:
+
+```powershell
+./scripts/Start-InventoryPreview.ps1
+# Restart unchanged images without a build:
+./scripts/Start-InventoryPreview.ps1 -SkipBuild
+# Stop only Inventory API/web:
+./scripts/Start-InventoryPreview.ps1 -Stop
+```
+
+Open **[Inventory preview](http://localhost:8081)**, [API readiness](http://localhost:5081/health/ready) and [OpenAPI](http://localhost:5081/openapi/v1.json). Add a product, choose **Manage stock**, receive/reserve units and confirm/cancel reservations. [Manual/API examples and actual verification](docs/inventory-verification.md).
+
+Preview uses `orderflow_test`, schema `inventory_preview`, and loopback ports 8081/5081. Its disposable data disappears if the tmpfs test database is recreated. It does not migrate development or alter the Foundation containers at port 8080. Do not apply the development migration command below for Inventory without separate authorization.
 
 ## Requirements
 
@@ -79,7 +95,9 @@ To add a deliberate schema change, edit the EF model, then use the pinned projec
 
 ```powershell
 dotnet tool restore --configfile NuGet.Config
-dotnet ef migrations add DescriptiveName --project src/OrderFlow.Modules.Catalog --startup-project src/OrderFlow.Api --output-dir Persistence/Migrations
+dotnet ef migrations add DescriptiveName --project src/OrderFlow.Modules.Catalog --startup-project src/OrderFlow.Api --context CatalogDbContext --output-dir Persistence/Migrations
+# Inventory uses its own project/context/history:
+dotnet ef migrations add DescriptiveName --project src/OrderFlow.Modules.Inventory --startup-project src/OrderFlow.Api --context InventoryDbContext --output-dir Persistence/Migrations
 ```
 
 Review the migration and snapshot, test against an empty test schema, then apply it explicitly. No production connection string belongs in this repository.
@@ -103,10 +121,10 @@ docker compose --profile test up -d --wait db-test
 ./scripts/Verify-Frontend.ps1
 ```
 
-The scripts require the pinned tools, fail on nonzero native exit codes and are called unchanged by GitHub Actions. `-SkipRestore` / `-SkipInstall` are conveniences for repeated local checks with an already verified dependency state; CI uses neither flag.
+The scripts require pinned tools and fail on nonzero native exit codes. CI calls the same scripts without skip flags. This local Inventory mission uses `Verify-Frontend.ps1 -SkipInstall` because new host installations are not authorized; npm locks and dependency identities are unchanged. Container builds retain isolated locked dependency restoration.
 
-- **Unit tests:** pure product normalization, validation and price boundaries.
-- **PostgreSQL HTTP integration:** real migrations, isolated schemas, persistence, pagination, duplicate races, health, database failure and OpenAPI through `WebApplicationFactory`.
+- **Unit tests:** product rules and Inventory quantities, keys and reservation transitions, reusing the existing domain-unit project.
+- **PostgreSQL HTTP integration:** real migrations, isolated schemas, deterministic concurrency/idempotency races, rollback, bounded-pool behavior, histories, health and OpenAPI through `WebApplicationFactory`.
 - **Interface tests:** real React components with HTTP simulated at `fetch`; these are **not E2E tests**.
 - **HTTP server tests:** actual loopback HTTP tests of the native Node static server and proxy, using a controlled upstream server.
 
@@ -132,4 +150,4 @@ Dependency changes require review of identity, stable version/peer compatibility
 
 ## Next step
 
-Define stock ownership and reservation rules with concurrent transaction tests in the next mission. Keep the modular monolith; introduce asynchronous infrastructure only when a concrete workflow needs it.
+Review this local Inventory delivery and authorize commits/publication separately. Define any subsequent order lifecycle as a new mission. Keep the modular monolith and introduce asynchronous infrastructure only when a concrete workflow needs it.

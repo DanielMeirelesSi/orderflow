@@ -532,7 +532,8 @@
         "type": "Project",
         "dependencies": {
           "Microsoft.AspNetCore.OpenApi": "[10.0.15, )",
-          "OrderFlow.Modules.Catalog": "[1.0.0, )"
+          "OrderFlow.Modules.Catalog": "[1.0.0, )",
+          "OrderFlow.Modules.Inventory": "[1.0.0, )"
         }
       },
       "orderflow.modules.catalog": {
@@ -540,6 +541,14 @@
         "dependencies": {
           "Microsoft.EntityFrameworkCore": "[10.0.15, )",
           "Npgsql.EntityFrameworkCore.PostgreSQL": "[10.0.4, )"
+        }
+      },
+      "orderflow.modules.inventory": {
+        "type": "Project",
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore": "[10.0.15, )",
+          "Npgsql.EntityFrameworkCore.PostgreSQL": "[10.0.4, )",
+          "OrderFlow.Modules.Catalog": "[1.0.0, )"
         }
       },
       "Microsoft.AspNetCore.OpenApi": {

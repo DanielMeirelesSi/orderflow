@@ -11,6 +11,7 @@ public static class CatalogModule
     public static IServiceCollection AddCatalog(this IServiceCollection services, string connectionString)
     {
         services.AddDbContext<CatalogDbContext>(options => options.UseNpgsql(connectionString));
+        services.AddScoped<ICatalogProducts, CatalogProducts>();
         return services;
     }
 

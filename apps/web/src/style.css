@@ -288,6 +288,42 @@ footer {
   overflow: hidden;
   clip-path: inset(50%);
 }
+.inventory-panel {
+  margin-top: 28px;
+}
+.inventory-content {
+  padding: 24px;
+}
+.stock-summary,
+.inventory-actions,
+.inventory-forms {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.stock-summary {
+  background: #f0f5fc;
+  border-radius: 8px;
+  padding: 8px 16px;
+  margin-bottom: 20px;
+}
+.inventory-forms > form {
+  flex: 1 1 240px;
+}
+.inventory-forms fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.inventory-content h3 {
+  margin-top: 28px;
+}
+.retry-operation {
+  border: 1px solid #aa7200;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 20px;
+}
 @media (max-width: 900px) {
   .workspace {
     grid-template-columns: 1fr;

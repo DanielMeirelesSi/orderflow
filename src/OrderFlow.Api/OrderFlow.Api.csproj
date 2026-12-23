@@ -1,6 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
   <ItemGroup>
     <ProjectReference Include="../OrderFlow.Modules.Catalog/OrderFlow.Modules.Catalog.csproj" />
+    <ProjectReference Include="../OrderFlow.Modules.Inventory/OrderFlow.Modules.Inventory.csproj" />
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" PrivateAssets="all" />
   </ItemGroup>

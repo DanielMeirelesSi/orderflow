@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-03",
+  "environment": "real web container -> Node proxy -> ASP.NET Core -> PostgreSQL test schema inventory_preview",
+  "syntheticProductId": "c8ddaa2d-a19e-4684-9ee8-ed612a2cd17d",
+  "calls": [
+    {
+      "method": "POST",
+      "path": "/api/products",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "path": "/api/inventory/products/c8ddaa2d-a19e-4684-9ee8-ed612a2cd17d/receipts",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/inventory/reservations",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "path": "/api/inventory/reservations",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "path": "/api/inventory/reservations/df43f9ea-4652-44ec-8680-af45080ac464/cancel",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/inventory/reservations/df43f9ea-4652-44ec-8680-af45080ac464/cancel",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/inventory/reservations/df43f9ea-4652-44ec-8680-af45080ac464/confirm",
+      "status": 409
+    },
+    {
+      "method": "POST",
+      "path": "/api/inventory/reservations",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "path": "/api/inventory/reservations/6b0bd623-2302-4671-85db-996017641c5d/confirm",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/inventory/reservations/6b0bd623-2302-4671-85db-996017641c5d/confirm",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/inventory/products/c8ddaa2d-a19e-4684-9ee8-ed612a2cd17d/receipts",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/inventory/products/c8ddaa2d-a19e-4684-9ee8-ed612a2cd17d/receipts",
+      "status": 409
+    },
+    {
+      "method": "POST",
+      "path": "/api/inventory/reservations",
+      "status": 409
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/products/c8ddaa2d-a19e-4684-9ee8-ed612a2cd17d",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/products/c8ddaa2d-a19e-4684-9ee8-ed612a2cd17d/movements",
+      "status": 200
+    }
+  ],
+  "exactReplayBodyAndLocationVerified": true,
+  "finalStock": {
+    "productId": "c8ddaa2d-a19e-4684-9ee8-ed612a2cd17d",
+    "physical": 1,
+    "reserved": 0,
+    "available": 1
+  },
+  "movementCount": 5,
+  "health": [
+    {
+      "url": "http://localhost:8081",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5081/health/live",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5081/health/ready",
+      "status": 200
+    }
+  ],
+  "openApi": {
+    "idempotencyHeaderRequired": true,
+    "quantityAndProductSchemas": [
+      {
+        "name": "ReceiptRequest",
+        "schema": {
+          "required": [
+            "quantity"
+          ],
+          "type": "object",
+          "properties": {
+            "quantity": {
+              "maximum": 2147483647,
+              "minimum": 1,
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        }
+      },
+      {
+        "name": "ReservationRequest",
+        "schema": {
+          "required": [
+            "productId",
+            "quantity"
+          ],
+          "type": "object",
+          "properties": {
+            "productId": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "quantity": {
+              "maximum": 2147483647,
+              "minimum": 1,
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "browser": {
+    "environment": "real in-app browser, same web container and PostgreSQL schema",
+    "visualInspection": true,
+    "steps": [
+      "Received 5: physical5/reserved0/available5",
+      "Reserved 2: physical5/reserved2/available3",
+      "Cancelled 2: physical5/reserved0/available5",
+      "Reserved 3: physical5/reserved3/available2",
+      "Confirmed 3: physical2/reserved0/available2"
+    ],
+    "finalReserved": 0,
+    "finalPhysical": 2,
+    "finalAvailable": 2,
+    "product": "INV-UI-001",
+    "evidenceReuse": "Browser flow verified after integration fixes; subsequent DTO-schema-only correction reverified through final real web HTTP/OpenAPI. Frontend and operation behavior unchanged."
+  },
+  "developmentDatabaseMigrated": false,
+  "newRemoteActions": false
+}

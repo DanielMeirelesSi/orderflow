@@ -1,0 +1,59 @@
+{
+  "temporaryBuildContextsRemaining": 0,
+  "developmentInventoryTableCount": 0,
+  "buildInputs": "Git-visible allowlist only: src, apps/web and named root build config; excludes env, dependencies, tools and outputs; source cloud files copied as bytes",
+  "runtimeEnvironmentExcludedFromEvidence": true,
+  "containers": [
+    {
+      "readOnly": true,
+      "ports": [
+        {
+          "hostIp": "127.0.0.1",
+          "hostPort": "5081"
+        }
+      ],
+      "name": "orderflow-inventory-api-1",
+      "capDrop": [
+        "ALL"
+      ],
+      "health": "healthy",
+      "securityOpt": [
+        "no-new-privileges:true"
+      ],
+      "user": "app"
+    },
+    {
+      "readOnly": true,
+      "ports": [
+        {
+          "hostIp": "127.0.0.1",
+          "hostPort": "8081"
+        }
+      ],
+      "name": "orderflow-inventory-web-1",
+      "capDrop": [
+        "ALL"
+      ],
+      "health": "healthy",
+      "securityOpt": [
+        "no-new-privileges:true"
+      ],
+      "user": "node"
+    }
+  ],
+  "date": "2026-12-03",
+  "images": [
+    {
+      "imageId": "sha256:61194b4cdc6a9335e4acb7fa4afbc6138025a2a2163fbb3edcf4f9f08515c2fa",
+      "credentialMatches": 0,
+      "environmentFiles": 0,
+      "tag": "orderflow-api:inventory-local"
+    },
+    {
+      "imageId": "sha256:a336b82632b01c5b28f2b5e7855afdc4b27062a7dc69b39cbbf0919fb5da2098",
+      "credentialMatches": 0,
+      "environmentFiles": 0,
+      "tag": "orderflow-web:inventory-local"
+    }
+  ]
+}

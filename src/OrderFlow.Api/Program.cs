@@ -4,6 +4,8 @@ using Microsoft.EntityFrameworkCore;
 using OrderFlow.Api;
 using OrderFlow.Modules.Catalog;
 using OrderFlow.Modules.Catalog.Persistence;
+using OrderFlow.Modules.Inventory;
+using OrderFlow.Modules.Inventory.Persistence;
 
 if (args.Contains("--probe"))
 {
@@ -24,9 +26,12 @@ builder.Logging.AddFilter("Microsoft.AspNetCore", LogLevel.Warning);
 builder.Services.AddProblemDetails();
 builder.Services.Configure<RouteHandlerOptions>(options => options.ThrowOnBadRequest = true);
 builder.Services.ConfigureHttpJsonOptions(options => options.SerializerOptions.NumberHandling = JsonNumberHandling.Strict);
-builder.Services.AddCatalog(builder.Configuration.GetConnectionString("Catalog")
-    ?? throw new InvalidOperationException("Configure the local Catalog connection string before starting the API."));
+var connectionString = builder.Configuration.GetConnectionString("Catalog")
+    ?? throw new InvalidOperationException("Configure the local Catalog connection string before starting the API.");
+builder.Services.AddCatalog(connectionString);
+builder.Services.AddInventory(connectionString);
 builder.Services.AddHealthChecks().AddCheck<CatalogReadiness>("catalog", tags: ["ready"]);
+builder.Services.AddHealthChecks().AddCheck<InventoryReadiness>("inventory", tags: ["ready"]);
 builder.Services.AddOpenApi();
 var app = builder.Build();
 if (args.Contains("--migrate"))
@@ -35,7 +40,8 @@ if (args.Contains("--migrate"))
     try
     {
         await scope.ServiceProvider.GetRequiredService<CatalogDbContext>().Database.MigrateAsync();
-        app.Logger.LogInformation("Catalog migrations applied.");
+        await scope.ServiceProvider.GetRequiredService<InventoryDbContext>().Database.MigrateAsync();
+        app.Logger.LogInformation("Catalog and Inventory migrations applied.");
     }
     catch (Exception error)
     {
@@ -50,6 +56,7 @@ app.MapHealthChecks("/health/live", new HealthCheckOptions { Predicate = _ => fa
 app.MapHealthChecks("/health/ready", new HealthCheckOptions { Predicate = check => check.Tags.Contains("ready") });
 if (app.Environment.IsDevelopment() || app.Environment.IsEnvironment("Testing")) app.MapOpenApi();
 app.MapCatalogEndpoints();
+app.MapInventoryEndpoints();
 app.Run();
 
 public partial class Program;

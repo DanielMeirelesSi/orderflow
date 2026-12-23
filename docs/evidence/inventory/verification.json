@@ -1,0 +1,935 @@
+{
+  "date": "2026-12-03",
+  "environment": "local Windows PowerShell verification plus Linux container builds; Inventory was not published or run in remote GitHub Actions",
+  "baselineSha": "0edef5349004e63e362ebdff3fb5c69e5309de71",
+  "branch": "codex/inventory-stock-reservation",
+  "uncommitted": true,
+  "total": 149,
+  "failed": 0,
+  "originalFoundationCasesPreserved": 73,
+  "suites": [
+    {
+      "suite": "domain-unit",
+      "command": "./scripts/Verify-Backend.ps1",
+      "report": "artifacts/backend/unit/unit.trx",
+      "reportSha256": "aac589946e17b6b244ef11b0f11a4e2e06f222d96c8536c2426178d9e91b4ac9",
+      "total": 44,
+      "passed": 44,
+      "failed": 0,
+      "skipped": 0,
+      "startedAt": "2026-12-03T15:52:21.6556135-03:00",
+      "finishedAt": "2026-12-03T15:52:40.7698794-03:00",
+      "cases": [
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_rejects_invalid_sku(sku: \"\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_normalizes_sku_and_name_and_generates_identity",
+          "outcome": "Passed",
+          "duration": "00:00:00.0050000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Invalid_keys_are_rejected_without_normalizing(key: \"\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Invalid_keys_are_rejected_without_normalizing(key: \"ação\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_rejects_invalid_sku(sku: \"ÁBC\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Invalid_keys_are_rejected_without_normalizing(key: \"a\\0b\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_rejects_invalid_price(value: \"0\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_rejects_invalid_sku(sku: \"   \")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Invalid_keys_are_rejected_without_normalizing(key: \"with space\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Invalid_keys_are_rejected_without_normalizing(key: null)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Incompatible_transitions_are_conflicts(current: \"confirmed\", target: \"cancelled\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Invalid_keys_are_rejected_without_normalizing(key: \"a/b\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Incompatible_transitions_are_conflicts(current: \"active\", target: \"active\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_reports_all_invalid_fields",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_rejects_invalid_price(value: \"1.001\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_rejects_invalid_sku(sku: \"A/B\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_rejects_invalid_name(name: \"   \")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Terminal_action_changes_once_or_replays(current: \"confirmed\", target: \"confirmed\", changes: False)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_rejects_invalid_sku(sku: \"ABC DEF\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Invalid_keys_are_rejected_without_normalizing(key: \" \")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_rejects_missing_price",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Nonpositive_or_missing_units_are_invalid(quantity: -2147483648)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_rejects_invalid_price(value: \"-0.01\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_rejects_invalid_name(name: null)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Terminal_action_changes_once_or_replays(current: \"active\", target: \"cancelled\", changes: True)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_accepts_price_boundaries_without_rounding(value: \"99999999.99\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Terminal_action_changes_once_or_replays(current: \"cancelled\", target: \"cancelled\", changes: False)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_rejects_invalid_sku(sku: \"-ABC\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Positive_int32_units_are_preserved(quantity: 2147483647)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_rejects_invalid_name(name: \"A\\0B\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_rejects_invalid_sku(sku: \"ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_accepts_price_boundaries_without_rounding(value: \"1.2300\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0050000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_accepts_price_boundaries_without_rounding(value: \"0.01\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Nonpositive_or_missing_units_are_invalid(quantity: 0)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0610000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_rejects_invalid_name(name: \"\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_rejects_invalid_sku(sku: null)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_rejects_invalid_price(value: \"100000000\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Key_limits_preserve_identity_and_reject_oversize",
+          "outcome": "Passed",
+          "duration": "00:00:00.0030000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Nonpositive_or_missing_units_are_invalid(quantity: -1)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.ProductTests.Create_rejects_name_above_120_code_units",
+          "outcome": "Passed",
+          "duration": "00:00:00.0610000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Incompatible_transitions_are_conflicts(current: \"cancelled\", target: \"confirmed\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Nonpositive_or_missing_units_are_invalid(quantity: null)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Positive_int32_units_are_preserved(quantity: 1)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "OrderFlow.Catalog.UnitTests.InventoryRulesTests.Terminal_action_changes_once_or_replays(current: \"active\", target: \"confirmed\", changes: True)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0050000"
+        }
+      ]
+    },
+    {
+      "suite": "real-postgresql-http",
+      "command": "./scripts/Verify-Backend.ps1",
+      "report": "artifacts/backend/integration/integration.trx",
+      "reportSha256": "768115d1432921da59053f6123d653c160293b35461a7b2df649ffe501fe2220",
+      "total": 71,
+      "passed": 71,
+      "failed": 0,
+      "skipped": 0,
+      "startedAt": "2026-12-03T15:52:48.0746964-03:00",
+      "finishedAt": "2026-12-03T15:53:56.7540899-03:00",
+      "cases": [
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Invalid_request_returns_problem_and_does_not_persist(json: \"{\\\"sku\\\":\\\"ABC\\\",\\\"name\\\":\\\"Name\\\",\\\"price\\\":100000000}\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.3000000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Invalid_pagination_returns_400(query: \"page=abc\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.9100000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Unknown_products_and_reservations_return_404",
+          "outcome": "Passed",
+          "duration": "00:00:00.5290000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Invalid_pagination_returns_400(query: \"pageSize=0\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.4730000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Simultaneous_duplicate_reservations_replay_one_effect_and_original_response",
+          "outcome": "Passed",
+          "duration": "00:00:01.2490000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Exact_numeric_values_are_preserved(jsonPrice: \"1.2300000000000000000000000000000000\", expectedPrice: \"1.23\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.4780000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Invalid_or_missing_key_rejects_mutation(key: null)",
+          "outcome": "Passed",
+          "duration": "00:00:00.3680000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Invalid_quantity_has_no_effect(json: \"{\\\"quantity\\\":null}\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.7620000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Missing_inventory_column_fails_readiness_but_not_liveness(table: \"inventory_movements\", column: \"physical_delta\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.0440000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Readiness_rejects_empty_schema",
+          "outcome": "Passed",
+          "duration": "00:00:01.2340000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Invalid_request_returns_problem_and_does_not_persist(json: \"{\\\"sku\\\":\\\"ABC\\\",\\\"name\\\":\\\"A\\\\u0000B\\\",\\\"price\\\":1}\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.5030000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.History_count_and_rows_share_one_snapshot_during_concurrent_write(kind: \"reservations\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.8030000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Insufficient_stock_failure_does_not_consume_idempotency_key",
+          "outcome": "Passed",
+          "duration": "00:00:00.8530000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Database_constraints_reject_invalid_balance_and_missing_product_identity",
+          "outcome": "Passed",
+          "duration": "00:00:00.7080000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Concurrent_confirm_and_cancel_have_one_winner_and_atomic_history",
+          "outcome": "Passed",
+          "duration": "00:00:01.0140000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Concurrent_reservations_respect_available_units(physical: 5, quantity: 4, participants: 2, successes: 1, reserved: 4)",
+          "outcome": "Passed",
+          "duration": "00:00:00.7690000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Invalid_request_returns_problem_and_does_not_persist(json: \"{\\\"sku\\\":null,\\\"name\\\":null,\\\"price\\\":null}\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.8000000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Reservation_without_product_identity_is_invalid_instead_of_missing",
+          "outcome": "Passed",
+          "duration": "00:00:00.2960000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.History_is_paged_and_documents_persisted_transitions",
+          "outcome": "Passed",
+          "duration": "00:00:01.0780000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Invalid_quantity_has_no_effect(json: \"{\\\"quantity\\\":1.5}\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.8720000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Empty_catalog_returns_empty_page",
+          "outcome": "Passed",
+          "duration": "00:00:00.5300000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Missing_inventory_column_fails_readiness_but_not_liveness(table: \"inventory_reservations\", column: \"status\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.6949999"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Openapi_includes_inventory_commands_and_conflicts",
+          "outcome": "Passed",
+          "duration": "00:00:00.5790000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Invalid_pagination_returns_400(query: \"pageSize=101\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.3810000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Exact_numeric_values_are_preserved(jsonPrice: \"10e-3\", expectedPrice: \"0.01\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.6290000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Repeated_terminal_operations_never_repeat_stock_effects(action: \"cancel\", incompatible: \"confirm\", physical: 5)",
+          "outcome": "Passed",
+          "duration": "00:00:01.1450000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Invalid_or_missing_key_rejects_mutation(key: \"bad key\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.6270000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.List_is_paged_in_sku_order",
+          "outcome": "Passed",
+          "duration": "00:00:00.7360000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Invalid_or_missing_key_rejects_mutation(key: \"invalid/segment\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.4330000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Invalid_or_missing_key_rejects_mutation(key: \"\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.6450000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Concurrent_equivalent_skus_create_exactly_one_row",
+          "outcome": "Passed",
+          "duration": "00:00:01.3590000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Movement_failure_rolls_back_balance_reservation_and_idempotency_claim",
+          "outcome": "Passed",
+          "duration": "00:00:01.4110000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Missing_inventory_column_fails_readiness_but_not_liveness(table: \"inventory_operations\", column: \"response_body\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.9020000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Database_outage_preserves_liveness_and_sanitizes_errors(includePassword: True)",
+          "outcome": "Passed",
+          "duration": "00:00:02.4560000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Existing_product_starts_with_zero_inventory",
+          "outcome": "Passed",
+          "duration": "00:00:00.4710000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Invalid_quantity_has_no_effect(json: \"null\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.7570000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Invalid_request_returns_problem_and_does_not_persist(json: \"{\\\"sku\\\":\\\"ABC\\\",\\\"name\\\":\\\"Name\\\",\\\"price\\\":1e-3}\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.8440000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Concurrent_reservations_respect_available_units(physical: 1, quantity: 1, participants: 16, successes: 1, reserved: 1)",
+          "outcome": "Passed",
+          "duration": "00:00:02.9470000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Missing_product_returns_404",
+          "outcome": "Passed",
+          "duration": "00:00:01.2270000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Invalid_quantity_has_no_effect(json: \"{\\\"quantity\\\":2147483648}\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.1330000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Repeated_terminal_operations_never_repeat_stock_effects(action: \"confirm\", incompatible: \"cancel\", physical: 2)",
+          "outcome": "Passed",
+          "duration": "00:00:01.1920000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Invalid_request_returns_problem_and_does_not_persist(json: \"{\\\"sku\\\":\\\"ABC\\\",\\\"name\\\":\\\"Name\\\",\\\"price\\\":1.0000000000000\"···)",
+          "outcome": "Passed",
+          "duration": "00:00:00.6230000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Invalid_quantity_has_no_effect(json: \"{\\\"quantity\\\":0}\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.9840000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Concurrent_key_reuse_with_different_quantity_conflicts",
+          "outcome": "Passed",
+          "duration": "00:00:02.4860000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Capacity_overflow_is_rejected_without_partial_receipt",
+          "outcome": "Passed",
+          "duration": "00:00:00.8209999"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Invalid_request_returns_problem_and_does_not_persist(json: \"{\\\"sku\\\":\\\"ABC\\\",\\\"name\\\":\\\"Name\\\",\\\"price\\\":0}\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.5430000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Invalid_quantity_has_no_effect(json: \"{\\\"quantity\\\":\\\"1\\\"}\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.3919999"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Cached_response_and_key_conflict_do_not_depend_on_catalog_lookup",
+          "outcome": "Passed",
+          "duration": "00:00:06.1950000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Foundation_upgrade_preserves_products_and_enables_inventory_only_after_migration",
+          "outcome": "Passed",
+          "duration": "00:00:01.8300000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Invalid_pagination_returns_400(query: \"page=2147483647&pageSize=100\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.4460000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Invalid_request_returns_problem_and_does_not_persist(json: \"{invalid\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.6250000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Invalid_request_returns_problem_and_does_not_persist(json: \"{}\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.6879999"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Invalid_pagination_returns_400(query: \"page=0\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.0610000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.History_count_and_rows_share_one_snapshot_during_concurrent_write(kind: \"movements\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.8190000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Single_connection_pool_supports_receipt_reservation_and_replay",
+          "outcome": "Passed",
+          "duration": "00:00:01.1800000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Invalid_request_returns_problem_and_does_not_persist(json: \"{\\\"sku\\\":\\\"ABC\\\",\\\"name\\\":\\\"Name\\\",\\\"price\\\":99999999.990000\"···)",
+          "outcome": "Passed",
+          "duration": "00:00:00.5150000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Invalid_request_returns_problem_and_does_not_persist(json: \"{\\\"sku\\\":\\\"ABC\\\",\\\"name\\\":\\\"Name\\\",\\\"price\\\":1.001}\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.5080000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Missing_inventory_column_fails_readiness_but_not_liveness(table: \"inventory_stock\", column: \"reserved\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.7840000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Invalid_quantity_has_no_effect(json: \"{}\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.6919999"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Concurrent_reservations_respect_available_units(physical: 12, quantity: 3, participants: 4, successes: 4, reserved: 12)",
+          "outcome": "Passed",
+          "duration": "00:00:01.3530000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Readiness_rejects_outdated_migration_history",
+          "outcome": "Passed",
+          "duration": "00:00:01.6080000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Openapi_describes_products_and_errors",
+          "outcome": "Passed",
+          "duration": "00:00:01.0180000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Invalid_request_returns_problem_and_does_not_persist(json: \"{\\\"sku\\\":\\\"ABC\\\",\\\"name\\\":\\\"Name\\\",\\\"price\\\":\\\"1.00\\\"}\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.6000000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Exact_numeric_values_are_preserved(jsonPrice: \"123e-2\", expectedPrice: \"1.23\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.4670000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Invalid_request_returns_problem_and_does_not_persist(json: \"null\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.4540000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Database_outage_preserves_liveness_and_sanitizes_errors(includePassword: False)",
+          "outcome": "Passed",
+          "duration": "00:00:02.6740000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Exact_numeric_values_are_preserved(jsonPrice: \"1e-2\", expectedPrice: \"0.01\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.6250000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Create_returns_normalized_persisted_product_and_location",
+          "outcome": "Passed",
+          "duration": "00:00:00.7090000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.CatalogApiTests.Readiness_requires_current_migrations_and_existing_tables",
+          "outcome": "Passed",
+          "duration": "00:00:05.7650000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Simultaneous_receipts_with_same_key_are_applied_once",
+          "outcome": "Passed",
+          "duration": "00:00:00.8250000"
+        },
+        {
+          "name": "OrderFlow.Api.IntegrationTests.InventoryApiTests.Invalid_quantity_has_no_effect(json: \"{\\\"quantity\\\":-1}\")",
+          "outcome": "Passed",
+          "duration": "00:00:02.2980000"
+        }
+      ]
+    },
+    {
+      "suite": "interface-http-simulated",
+      "command": "./scripts/Verify-Frontend.ps1 -SkipInstall",
+      "report": "artifacts/frontend/junit.xml",
+      "reportSha256": "d9dfeb211adc49de852a2e03150dc5045f5858fccf2fc276b4984781a0cd7a8f",
+      "total": 27,
+      "failed": 0,
+      "cases": [
+        {
+          "name": "shows loading while the initial HTTP request is pending",
+          "durationSeconds": "0.2847509",
+          "outcome": "Passed"
+        },
+        {
+          "name": "shows an empty catalog",
+          "durationSeconds": "0.1065143",
+          "outcome": "Passed"
+        },
+        {
+          "name": "renders products and BRL prices",
+          "durationSeconds": "0.0532714",
+          "outcome": "Passed"
+        },
+        {
+          "name": "submits a numeric price and displays the persisted product",
+          "durationSeconds": "0.6243062",
+          "outcome": "Passed"
+        },
+        {
+          "name": "shows duplicate-SKU feedback and preserves the form",
+          "durationSeconds": "0.394999",
+          "outcome": "Passed"
+        },
+        {
+          "name": "shows server field-validation feedback",
+          "durationSeconds": "0.5519769",
+          "outcome": "Passed"
+        },
+        {
+          "name": "handles network errors and recovers on retry",
+          "durationSeconds": "0.1530912",
+          "outcome": "Passed"
+        },
+        {
+          "name": "handles invalid-json errors and recovers on retry",
+          "durationSeconds": "0.1466833",
+          "outcome": "Passed"
+        },
+        {
+          "name": "handles unexpected-shape errors and recovers on retry",
+          "durationSeconds": "0.1007555",
+          "outcome": "Passed"
+        },
+        {
+          "name": "prevents another submission while a create request is pending",
+          "durationSeconds": "0.4057467",
+          "outcome": "Passed"
+        },
+        {
+          "name": "preserves form input and permits retry after a failed submission",
+          "durationSeconds": "0.4160444",
+          "outcome": "Passed"
+        },
+        {
+          "name": "pages through the catalog",
+          "durationSeconds": "0.1011671",
+          "outcome": "Passed"
+        },
+        {
+          "name": "opens inventory with physical, reserved, available and persisted histories",
+          "durationSeconds": "0.6607784",
+          "outcome": "Passed"
+        },
+        {
+          "name": "receives integer units with an idempotency key and refreshes the balance",
+          "durationSeconds": "0.2497922",
+          "outcome": "Passed"
+        },
+        {
+          "name": "creates a reservation and refreshes its persisted state",
+          "durationSeconds": "0.2690585",
+          "outcome": "Passed"
+        },
+        {
+          "name": "performs confirm and removes actions for the terminal reservation",
+          "durationSeconds": "0.2479934",
+          "outcome": "Passed"
+        },
+        {
+          "name": "performs cancel and removes actions for the terminal reservation",
+          "durationSeconds": "0.3410955",
+          "outcome": "Passed"
+        },
+        {
+          "name": "retains the same command and key after an uncertain network outcome, including panel remount",
+          "durationSeconds": "0.6896451",
+          "outcome": "Passed"
+        },
+        {
+          "name": "shows a definitive conflict and permits an edited command with a fresh key",
+          "durationSeconds": "0.3009072",
+          "outcome": "Passed"
+        },
+        {
+          "name": "handles network stock reads and recovers with refresh",
+          "durationSeconds": "0.1674381",
+          "outcome": "Passed"
+        },
+        {
+          "name": "handles malformed stock reads and recovers with refresh",
+          "durationSeconds": "0.1797392",
+          "outcome": "Passed"
+        },
+        {
+          "name": "handles inconsistent stock reads and recovers with refresh",
+          "durationSeconds": "0.1591732",
+          "outcome": "Passed"
+        },
+        {
+          "name": "prevents a duplicate click while a command is pending",
+          "durationSeconds": "0.2810109",
+          "outcome": "Passed"
+        },
+        {
+          "name": "paginates movement history independently from reservations",
+          "durationSeconds": "0.3322435",
+          "outcome": "Passed"
+        },
+        {
+          "name": "does not let a late unmounted request erase a newer unresolved command",
+          "durationSeconds": "1.1412984",
+          "outcome": "Passed"
+        },
+        {
+          "name": "recovers controls after a transient saved-retry cleanup failure",
+          "durationSeconds": "0.5288155",
+          "outcome": "Passed"
+        },
+        {
+          "name": "rejects a non-string reservation status instead of hiding valid actions silently",
+          "durationSeconds": "0.1299701",
+          "outcome": "Passed"
+        }
+      ],
+      "passed": 27
+    },
+    {
+      "suite": "real-native-http-proxy",
+      "command": "./scripts/Verify-Frontend.ps1 -SkipInstall",
+      "report": "artifacts/frontend/server-junit.xml",
+      "reportSha256": "18fcf627ecaec8619b591ae427026492ff38926f81771272f8a5d2dc8971d6f9",
+      "total": 7,
+      "passed": 7,
+      "failed": 0,
+      "cases": [
+        {
+          "name": "serves the production entrypoint with browser security headers",
+          "durationSeconds": "0.220945",
+          "outcome": "Passed"
+        },
+        {
+          "name": "serves JS assets with a MIME type and supports HEAD",
+          "durationSeconds": "0.033836",
+          "outcome": "Passed"
+        },
+        {
+          "name": "proxies method, JSON body, query string, status and Location to the fixed API",
+          "durationSeconds": "0.045589",
+          "outcome": "Passed"
+        },
+        {
+          "name": "forwards Inventory idempotency keys while filtering unrelated sensitive headers",
+          "durationSeconds": "0.019774",
+          "outcome": "Passed"
+        },
+        {
+          "name": "never exposes dotfiles, traversal, source files or unknown paths",
+          "durationSeconds": "0.036868",
+          "outcome": "Passed"
+        },
+        {
+          "name": "rejects absolute-form requests instead of becoming an open proxy",
+          "durationSeconds": "0.007232",
+          "outcome": "Passed"
+        },
+        {
+          "name": "returns sanitized 502 when the API is unreachable",
+          "durationSeconds": "0.018805",
+          "outcome": "Passed"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "scope": "unit",
+      "linePercent": 3.57,
+      "branchPercent": 49.47,
+      "covered": 32,
+      "valid": 896,
+      "packages": [
+        {
+          "name": "OrderFlow.Modules.Catalog",
+          "linePercent": 9.81,
+          "branchPercent": 60.46
+        },
+        {
+          "name": "OrderFlow.Modules.Inventory",
+          "linePercent": 1.61,
+          "branchPercent": 40.38
+        }
+      ],
+      "criticalClasses": [
+        {
+          "name": "OrderFlow.Modules.Catalog.Products.Product",
+          "linePercent": 100.0,
+          "branchPercent": 100.0
+        },
+        {
+          "name": "OrderFlow.Modules.Inventory.InventoryRules",
+          "linePercent": 100.0,
+          "branchPercent": 100.0
+        }
+      ],
+      "reportSha256": "31b060fbfd244b234fd6372dabb4e49e3e17bfafe778c44991f0d27369e45abf"
+    },
+    {
+      "scope": "integration",
+      "linePercent": 85.83,
+      "branchPercent": 58.52,
+      "covered": 1030,
+      "valid": 1200,
+      "packages": [
+        {
+          "name": "OrderFlow.Api",
+          "linePercent": 50.0,
+          "branchPercent": 38.52
+        },
+        {
+          "name": "OrderFlow.Modules.Catalog",
+          "linePercent": 96.26,
+          "branchPercent": 89.53
+        },
+        {
+          "name": "OrderFlow.Modules.Inventory",
+          "linePercent": 98.53,
+          "branchPercent": 79.8
+        }
+      ],
+      "criticalClasses": [
+        {
+          "name": "OrderFlow.Modules.Catalog.Products.Product",
+          "linePercent": 100.0,
+          "branchPercent": 88.46
+        },
+        {
+          "name": "OrderFlow.Modules.Inventory.InventoryRules",
+          "linePercent": 100.0,
+          "branchPercent": 69.04
+        }
+      ],
+      "reportSha256": "9d34236be8133227c1bcf8176d3de554e2d307cb4b7d41c6ce3faad81d70a44f"
+    },
+    {
+      "scope": "interface-http-simulated",
+      "linePercent": 89.91,
+      "branchPercent": 82.67,
+      "covered": 205,
+      "valid": 228,
+      "packages": [
+        {
+          "name": "src",
+          "linePercent": 100.0,
+          "branchPercent": 100.0
+        },
+        {
+          "name": "src.features.inventory",
+          "linePercent": 87.17,
+          "branchPercent": 81.33
+        },
+        {
+          "name": "src.features.products",
+          "linePercent": 95.77,
+          "branchPercent": 86.76
+        }
+      ],
+      "criticalClasses": [],
+      "reportSha256": "11d0d7aabec3b1c8228b733645312cb922b80515edcc30fae970001e1c4a9bbf"
+    }
+  ],
+  "coverageNote": "Scopes are reported separately, not merged. Native HTTP has no percentage. Duplicate Cobertura copies are not summed.",
+  "dependencies": {
+    "newIdentities": 0,
+    "newHostToolsInstalled": false,
+    "frontendHostInstallSkipped": true,
+    "uniqueNugetIdentities": 83,
+    "npmLockChanged": false,
+    "integrityChanged": false
+  },
+  "review": {
+    "redProxyCases": 1,
+    "independentInitialFindings": [
+      "P1: proxy stripped idempotency header",
+      "P2: nested pooled connection checkout",
+      "P2: late panel response removed newer key",
+      "P2: history count/page snapshots differed"
+    ],
+    "redUiCases": 4,
+    "additionalCorrections": [
+      "Storage error cleared after verified cleanup",
+      "Product ID presence and positive quantity metadata",
+      "Strict string reservation state",
+      "Pending operation details visible"
+    ],
+    "targetedGreenNativeCases": 7,
+    "redBackendCases": 4,
+    "targetedGreenInterfaceCases": 27,
+    "finalFullSuitePassed": true,
+    "targetedGreenBackendCases": 5,
+    "fixReview": "Corrected by implementer with observed red/green regressions and full suite; no second independent review claimed"
+  }
+}

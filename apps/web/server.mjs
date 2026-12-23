@@ -61,7 +61,7 @@ export function createWebServer({
     }
     if (pathname === '/api' || pathname.startsWith('/api/')) {
       const headers = {};
-      for (const name of ['content-type', 'accept'])
+      for (const name of ['content-type', 'accept', 'idempotency-key'])
         if (request.headers[name]) headers[name] = request.headers[name];
       const upstream = proxyRequest(
         {
